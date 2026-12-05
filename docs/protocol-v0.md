@@ -1,7 +1,7 @@
 <!-- author: Claude -->
 <!-- ordered-by: Anselm -->
 <!-- written: 2026-11-01 -->
-<!-- revised: 2026-11-26 -->
+<!-- revised: 2026-12-05 -->
 <!-- revision: 1 -->
 # The module protocol, version 0
 
@@ -170,6 +170,9 @@ that uses it; changing a message here is a change to the kernel only.
 
 The manifest that arranges modules under this protocol, as a transport between engines, is
 proposed separately in [RFC 0001](/docs/rfc/0001-manifest) (2026-11-07).
+
+A general form of these rules, for any engine, with levels of conformance, is drafted in
+[A simulation protocol](/docs/guides/simulation-protocol) (2026-12-05).
 
 ## Status
 

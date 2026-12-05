@@ -93,7 +93,7 @@ time cursor.
 - [Workspace](/docs/system/workspace), how the folders are laid out and how to behave in a shared one.
 - [Time](/docs/system/time), [Vocabulary](/docs/system/vocabulary), [Adding a module](/docs/system/adding-a-module), [Limits today](/docs/system/limits).
 - The future as tables: [Known future events](/docs/events/known), the calendar with a date and a source per row, and [Wild cards](/docs/events/wild-cards), the black swans with a rough chance a year and the effect a run applies.
-- To build a simulation of your own on any engine, give [Building a simulation from scratch, with a language model](/docs/guides/building-a-simulation-from-scratch) to your model.
+- To build a simulation of your own on any engine, give [Building a simulation from scratch, with a language model](/docs/guides/building-a-simulation-from-scratch) to your model; [A simulation protocol](/docs/guides/simulation-protocol) states the same practices as rules.
 - A guide that is not about this engine: [How to write your own digital twin](/docs/guides/writing-a-digital-twin), for people and for language models to read as context.
 - A proposal: [RFC 0001](/docs/rfc/0001-manifest), the manifest as a common transport for simulations between engines, in JSON, with a schema.
 
