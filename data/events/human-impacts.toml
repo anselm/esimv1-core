@@ -1,0 +1,985 @@
+# Human actions with downstream consequences: a first catalogue of "cards" for a planet of objects.
+#
+# Written 2026-12-16 by Claude (Fable 5.2) from memory alone, on Anselm's word that a language model's memory can
+# stand in for aggregation until real aggregation is done. EVERY ROW IS RECALLED AND UNCHECKED: no source was opened
+# for any of them. Places are approximate points (lat, lon) for a mark on a map, not outlines. Dates and names are as
+# remembered. A `note` marks a causal claim known to be disputed. No module reads this file yet.
+#
+# chain   the steps outward from the action, in order, as a reader would tell them
+# shared  the wider things the card touches, through which cards would couple (never card to card)
+# lever   the choice a player could make differently
+# bottom  what it would move on a region's bottom line
+
+standing = "recalled"
+
+# ---------------------------------------------------------------- North America
+[[card]]
+id = "plains-dust-bowl"
+title = "Ploughing the southern Plains"
+region = "North America"
+where = "Oklahoma and Texas panhandles, Kansas, 1930s"
+at = [36.7, -101.5]
+action = "Native grassland ploughed for wheat during a wet decade"
+actors = ["wheat farmers", "land speculators", "federal soil service"]
+chain = ["grass roots gone", "drought arrives", "topsoil blows away in dust storms", "farms fail", "mass migration west", "soil conservation law and shelterbelts"]
+shared = ["drought", "grain price", "migration"]
+lever = "Keep the driest land in grass"
+bottom = ["soil", "livelihoods", "displaced people"]
+
+[[card]]
+id = "ogallala-aquifer"
+title = "Pumping the High Plains aquifer"
+region = "North America"
+where = "Nebraska to Texas"
+at = [37.5, -101.0]
+action = "Irrigation pumping far above recharge"
+actors = ["irrigators", "feedlots and meatpackers", "groundwater districts"]
+chain = ["water table falls", "wells go dry or cost more to pump", "irrigated corn gives way to dryland crops", "feedlots lose local grain", "towns shrink"]
+shared = ["grain price", "beef price"]
+lever = "Cap pumping at a rate that lasts a century"
+bottom = ["water", "livelihoods"]
+
+[[card]]
+id = "colorado-river"
+title = "A river promised twice over"
+region = "North America"
+where = "Colorado River basin, United States and Mexico"
+at = [36.0, -114.7]
+action = "More water allocated than the river carries, then warming reduces the flow"
+actors = ["seven basin states", "irrigation districts", "cities", "Bureau of Reclamation", "Mexico"]
+chain = ["reservoirs fall", "hydropower output drops", "shortage declared and farms cut first", "fields fallowed", "the delta stays dry and its wetlands and fishery are gone"]
+shared = ["temperature", "snowpack", "electricity"]
+lever = "Reduce allocations to the measured flow"
+bottom = ["water", "electricity", "wetland life"]
+
+[[card]]
+id = "gulf-dead-zone"
+title = "Corn Belt fertiliser in the Gulf of Mexico"
+region = "North America"
+where = "Mississippi basin and the Louisiana shelf"
+at = [28.8, -90.5]
+action = "Nitrogen fertiliser and tile drainage across the Corn Belt"
+actors = ["corn and soy farmers", "fertiliser makers", "ethanol mandate", "Gulf shrimpers"]
+chain = ["nitrate runs down the Mississippi", "algae bloom and decay", "bottom water loses its oxygen each summer", "shrimp and fish leave or die", "shrimpers travel farther for less"]
+shared = ["grain price", "river flow"]
+lever = "Wetlands and cover crops on drained fields"
+bottom = ["marine life", "livelihoods"]
+
+[[card]]
+id = "grand-banks-cod"
+title = "The northern cod"
+region = "North America"
+where = "Grand Banks, Newfoundland"
+at = [47.0, -51.0]
+action = "Industrial trawling above what the stock could bear, with optimistic stock assessments"
+actors = ["offshore trawler fleets", "inshore fishers", "federal fisheries department"]
+chain = ["catches hold up while the stock shrinks", "collapse", "moratorium in 1992", "tens of thousands of jobs lost", "outports empty", "the stock stays low for decades", "fishery shifts to crab and shrimp"]
+shared = ["fish price", "migration"]
+lever = "Cut the quota when the inshore fishers first reported smaller fish"
+bottom = ["marine life", "livelihoods"]
+
+[[card]]
+id = "western-fire-deficit"
+title = "A century of putting fires out"
+region = "North America"
+where = "California and the western United States"
+at = [39.8, -121.4]
+action = "Suppression of nearly every fire, and an end to Indigenous burning, with houses built into the forest"
+actors = ["forest and fire agencies", "tribes", "home builders", "insurers", "utilities"]
+chain = ["fuel accumulates", "warming dries it", "fires too intense to fight", "towns burn", "smoke over cities for weeks", "insurers withdraw", "home values and local budgets fall"]
+shared = ["temperature", "drought", "insurance"]
+lever = "Prescribed and cultural burning at scale"
+bottom = ["deaths", "homes", "forest"]
+
+[[card]]
+id = "sea-otters-kelp"
+title = "Otters, urchins and kelp"
+region = "North America"
+where = "Aleutians to California"
+at = [52.0, -175.0]
+action = "The fur trade removed sea otters from most of their range"
+actors = ["fur traders", "abalone and urchin divers", "wildlife agencies"]
+chain = ["urchins multiply without their predator", "urchins graze the kelp to bare rock", "fish and invertebrates that lived in the kelp go", "less carbon held, more wave energy on shore"]
+shared = ["sea temperature"]
+lever = "Protect and reintroduce otters"
+bottom = ["marine life", "coast"]
+
+[[card]]
+id = "pacific-oyster-acid"
+title = "Oyster larvae and corrosive water"
+region = "North America"
+where = "Oregon and Washington hatcheries"
+at = [45.4, -123.9]
+action = "Carbon dioxide absorbed by the ocean, upwelled along the coast"
+actors = ["shellfish hatcheries", "growers", "state agencies"]
+chain = ["upwelled water too acidic for larvae to build shell", "hatchery die-offs in the late 2000s", "growers short of seed", "hatcheries monitor and buffer their intake water"]
+shared = ["carbon dioxide", "ocean chemistry"]
+lever = "Global emissions; locally, buffering"
+bottom = ["marine life", "livelihoods"]
+
+# ---------------------------------------------------------------- Central America and the Caribbean
+[[card]]
+id = "caribbean-reefs"
+title = "Reefs without grazers"
+region = "Central America and Caribbean"
+where = "Jamaica and the wider Caribbean"
+at = [18.4, -77.3]
+action = "Parrotfish and other grazers fished out; sewage and runoff; then warming"
+actors = ["reef fishers", "resorts", "coastal towns"]
+chain = ["a disease kills the grazing urchins in 1983", "nothing is left to graze", "seaweed overgrows the coral", "bleaching and storms finish weakened reefs", "fish catch and dive tourism fall", "waves reach the shore unbroken"]
+shared = ["sea temperature", "tourism", "storms"]
+lever = "Ban parrotfish traps and treat sewage"
+bottom = ["marine life", "livelihoods", "coast"]
+
+[[card]]
+id = "haiti-charcoal"
+title = "Hillsides for charcoal"
+region = "Central America and Caribbean"
+where = "Haiti"
+at = [18.9, -72.3]
+action = "Trees cut for charcoal and small plots on steep slopes"
+actors = ["charcoal makers", "urban households with no other fuel", "smallholders"]
+chain = ["slopes laid bare", "soil washes off", "storm rain becomes flash floods and landslides", "thousands die in storms that kill few next door", "yields fall and more people depend on charcoal"]
+shared = ["storms", "food price"]
+lever = "Another cooking fuel for the cities"
+bottom = ["deaths", "soil", "livelihoods"]
+
+[[card]]
+id = "dry-corridor"
+title = "The Dry Corridor"
+region = "Central America and Caribbean"
+where = "Guatemala, Honduras, El Salvador, Nicaragua"
+at = [14.3, -89.0]
+action = "Warming and El Niño droughts on rain-fed smallholdings; coffee rust in warmer highlands"
+actors = ["subsistence farmers", "coffee pickers", "aid agencies", "smugglers"]
+chain = ["maize and beans fail in consecutive years", "coffee rust takes the wage work", "households sell animals and land", "hunger", "migration north"]
+shared = ["El Niño", "temperature", "coffee price", "migration"]
+lever = "Water storage, shade coffee, crop insurance"
+bottom = ["hunger", "displaced people"]
+
+[[card]]
+id = "panama-canal-drought"
+title = "A canal that runs on rain"
+region = "Central America and Caribbean"
+where = "Gatun Lake, Panama"
+at = [9.2, -79.9]
+action = "Each transit spends fresh water from a rain-fed lake; the watershed's forest is cleared at its edges"
+actors = ["canal authority", "shipping lines", "Panama City water users"]
+chain = ["El Niño drought in 2023", "lake level falls", "daily transits and draught cut", "ships queue, reroute or auction slots", "freight costs rise worldwide"]
+shared = ["El Niño", "shipping cost"]
+lever = "Keep the watershed forested; build storage"
+bottom = ["trade", "water"]
+
+[[card]]
+id = "sargassum-belt"
+title = "The sargassum belt"
+region = "Central America and Caribbean"
+where = "Tropical Atlantic to the Caribbean coasts"
+at = [15.0, -61.0]
+action = "Probably nutrients from rivers and upwelling, with warm water"
+actors = ["resorts", "fishers", "municipalities"]
+chain = ["a floating seaweed belt forms most years since 2011", "mats pile on beaches and rot", "nearshore water loses oxygen; seagrass, turtles' nests and fish suffer", "tourism falls and clean-up costs rise"]
+shared = ["sea temperature", "river nutrients", "tourism"]
+lever = "Unclear"
+bottom = ["marine life", "livelihoods"]
+note = "The cause is not settled; the nutrient explanation is one of several."
+
+# ---------------------------------------------------------------- South America
+[[card]]
+id = "peru-anchoveta"
+title = "The anchoveta and the warm years"
+region = "South America"
+where = "Humboldt Current off Peru"
+at = [-11.0, -78.5]
+action = "The world's largest single-species fishery, on a stock that warm water drives deep and south"
+actors = ["fishmeal fleet and plants", "the marine institute that sets the quota", "artisanal fishers", "fish farms and pig farms abroad"]
+chain = ["El Niño warms the surface and anchoveta go deeper or leave", "seabirds, sea lions and penguins starve", "the season is cut or cancelled", "fishmeal price jumps", "salmon, shrimp and pig feed cost more worldwide", "feed makers buy more soy", "fleet crews and plant workers go unpaid"]
+shared = ["El Niño", "sea temperature", "fishmeal price", "soy price"]
+lever = "Close the season early in warm years; leave more for the birds"
+bottom = ["wildlife deaths", "livelihoods", "food price"]
+note = "The 1972 collapse followed heavy fishing into an El Niño."
+
+[[card]]
+id = "amazon-flying-rivers"
+title = "Amazon forest and the rain to the south"
+region = "South America"
+where = "Brazilian Amazon, and south-central Brazil downwind"
+at = [-9.0, -56.0]
+action = "Forest cleared for cattle pasture and soy"
+actors = ["ranchers and land grabbers", "meatpackers", "soy traders", "the environment agency", "Indigenous territories"]
+chain = ["fewer trees return less moisture to the air", "the dry season lengthens downwind", "coffee and second-crop maize yields fall", "reservoirs in the south-east run low", "gas plants run and power bills rise", "drought and fire kill more forest", "past some point the forest cannot hold itself"]
+shared = ["rainfall", "coffee price", "soy price", "beef price", "electricity", "carbon", "tipping: Amazon dieback"]
+lever = "Stop clearing; restore the arc of deforestation"
+bottom = ["forest", "rain", "electricity", "food price", "carbon"]
+
+[[card]]
+id = "andes-glaciers"
+title = "Tropical glaciers"
+region = "South America"
+where = "Peru and Bolivia"
+at = [-16.3, -68.1]
+action = "Global warming"
+actors = ["highland farmers", "city water utilities", "hydropower operators"]
+chain = ["glaciers retreat", "meltwater rises for a while, then falls for good", "dry-season rivers shrink", "La Paz and coastal Peru short of water", "irrigation and hydropower lose their buffer", "glacial lakes threaten towns below"]
+shared = ["temperature", "electricity"]
+lever = "Global emissions; locally, storage"
+bottom = ["water", "electricity"]
+
+[[card]]
+id = "ecuador-shrimp-mangroves"
+title = "Shrimp ponds where the mangroves were"
+region = "South America"
+where = "Gulf of Guayaquil, Ecuador"
+at = [-2.6, -80.0]
+action = "Mangrove cleared for export shrimp ponds"
+actors = ["shrimp farm owners", "exporters and supermarkets", "crab and cockle gatherers"]
+chain = ["nursery habitat for fish, crab and cockle gone", "gatherers lose their catch", "pond disease forces abandonment or new clearing", "the coast loses its storm and erosion buffer", "carbon in mangrove mud released"]
+shared = ["shrimp price", "storms", "sea level", "carbon"]
+lever = "Keep the mangrove; farm behind it"
+bottom = ["marine life", "livelihoods", "coast", "carbon"]
+
+[[card]]
+id = "cerrado-soy"
+title = "The savanna behind the soy"
+region = "South America"
+where = "Cerrado, central Brazil"
+at = [-12.5, -46.0]
+action = "Deep-rooted savanna converted to soy, cotton and irrigated farms"
+actors = ["agribusiness", "commodity traders", "traditional communities", "importers in China and Europe"]
+chain = ["less water reaches the aquifers", "rivers that rise in the Cerrado run lower", "hydropower and towns downstream affected", "wildlife of a little-protected biome lost", "carbon in roots and soil released"]
+shared = ["soy price", "river flow", "electricity", "carbon"]
+lever = "Extend the Amazon soy moratorium to the Cerrado"
+bottom = ["wildlife", "water", "carbon"]
+
+[[card]]
+id = "chile-salmon"
+title = "Salmon farms in the fjords"
+region = "South America"
+where = "Chiloé and Patagonia, Chile"
+at = [-42.6, -73.8]
+action = "Dense salmon farming in sheltered water, fed on fishmeal"
+actors = ["salmon companies", "fishmeal suppliers", "artisanal fishers and shellfish gatherers"]
+chain = ["nutrients and antibiotics accumulate", "a virus outbreak, then an algal bloom in a warm 2016, kill millions of fish", "dead salmon dumped at sea", "a red tide closes the shellfish beds", "Chiloé blockaded in protest"]
+shared = ["El Niño", "sea temperature", "fishmeal price"]
+lever = "Lower stocking density; farms out of enclosed fjords"
+bottom = ["marine life", "livelihoods"]
+note = "Whether the dumping worsened the red tide is disputed."
+
+[[card]]
+id = "amazon-gold-mercury"
+title = "Wildcat gold"
+region = "South America"
+where = "Yanomami territory and the Madre de Dios, Amazon"
+at = [2.8, -63.8]
+action = "Illegal alluvial gold mining with mercury"
+actors = ["wildcat miners", "gold buyers and refiners", "Indigenous peoples", "federal police"]
+chain = ["river beds dredged and forest stripped", "mercury enters the river", "it concentrates up the food chain in fish", "people who live on fish are poisoned", "malaria and hunger follow the miners"]
+shared = ["gold price"]
+lever = "Trace gold at the refinery"
+bottom = ["deaths", "river life", "forest"]
+
+[[card]]
+id = "atacama-lithium"
+title = "Brine under the salt flats"
+region = "South America"
+where = "Salar de Atacama, Chile"
+at = [-23.5, -68.3]
+action = "Lithium brine pumped and evaporated in one of the driest places on Earth"
+actors = ["lithium companies", "battery and car makers", "Atacameño communities"]
+chain = ["brine and fresh water drawn down", "lagoons shrink", "flamingos lose feeding grounds", "communities dispute water rights"]
+shared = ["lithium price", "energy transition"]
+lever = "Direct extraction that returns the brine"
+bottom = ["water", "wildlife"]
+note = "How far pumping, as against drought, explains the lagoons is disputed."
+
+# ---------------------------------------------------------------- Europe
+[[card]]
+id = "baltic-dead-zones"
+title = "The Baltic's dead bottom"
+region = "Europe"
+where = "Baltic Sea"
+at = [57.5, 19.5]
+action = "Farm and sewage nutrients into a nearly enclosed sea; heavy fishing"
+actors = ["farmers of nine countries", "cities", "cod fishers", "the fisheries council"]
+chain = ["algal blooms each summer", "deep water loses oxygen", "cod eggs cannot survive there", "eastern cod stock collapses and fishing is closed", "sprat multiply and the food web shifts"]
+shared = ["sea temperature", "fish price"]
+lever = "Cut nutrient loads faster than warming raises them"
+bottom = ["marine life", "livelihoods"]
+
+[[card]]
+id = "iberia-fire-plantations"
+title = "Abandoned land and eucalyptus"
+region = "Europe"
+where = "Central Portugal"
+at = [39.9, -8.2]
+action = "Villages emptied; farmland went to unmanaged eucalyptus and pine"
+actors = ["absentee landowners", "pulp industry", "rural councils", "civil protection"]
+chain = ["continuous fuel with nobody tending it", "heat wave and wind", "the 2017 fires kill more than a hundred people", "more people leave", "more land unmanaged"]
+shared = ["temperature", "drought"]
+lever = "Pay for grazing and mixed native woodland"
+bottom = ["deaths", "forest", "livelihoods"]
+
+[[card]]
+id = "rhine-low-water"
+title = "A river too low to load"
+region = "Europe"
+where = "Rhine at Kaub, Germany"
+at = [50.1, 7.8]
+action = "Warming: less snow and glacier melt, hotter dry summers"
+actors = ["barge operators", "chemical and steel plants", "power stations"]
+chain = ["water level falls in 2018 and 2022", "barges sail part-loaded or not at all", "plants cut output for want of materials and coal", "fuel prices rise inland", "warm low rivers also force nuclear plants in France to throttle"]
+shared = ["temperature", "drought", "electricity", "shipping cost"]
+lever = "Global emissions; locally, shallower barges"
+bottom = ["trade", "electricity"]
+
+[[card]]
+id = "europe-insects"
+title = "Fewer insects"
+region = "Europe"
+where = "Farmland of north-west Europe"
+at = [51.3, 6.6]
+action = "Intensive farming: pesticides, lost hedges and meadows, nitrogen"
+actors = ["farmers", "agrochemical makers", "the common agricultural policy"]
+chain = ["flying insect biomass falls steeply in protected areas over decades", "insect-eating farmland birds decline", "wild pollination weakens", "natural pest control weakens and spraying rises"]
+shared = ["food price"]
+lever = "Pay for flower margins and less spraying"
+bottom = ["wildlife"]
+
+[[card]]
+id = "dutch-nitrogen"
+title = "The nitrogen ruling"
+region = "Europe"
+where = "The Netherlands"
+at = [52.1, 5.6]
+action = "Very dense livestock farming emitting ammonia"
+actors = ["dairy and pig farmers", "the Council of State", "builders", "a farmers' party"]
+chain = ["nitrogen falls on protected heath and dunes", "grasses and nettles replace their plants; insects and birds go", "a 2019 court ruling voids the permit system", "housing and road projects halted", "plans to buy out farms", "tractor protests and an election upset"]
+shared = ["housing", "politics"]
+lever = "Reduce the herd near reserves, early and paid"
+bottom = ["wildlife", "livelihoods"]
+
+[[card]]
+id = "mar-menor"
+title = "A lagoon turned to soup"
+region = "Europe"
+where = "Mar Menor, Murcia, Spain"
+at = [37.7, -0.8]
+action = "Irrigated vegetable farming, some of it unlicensed, draining nitrate into a lagoon"
+actors = ["vegetable growers and exporters", "regional government", "residents", "tourism businesses"]
+chain = ["the lagoon turns green in 2016", "seagrass dies in the dark", "oxygen crashes; tonnes of fish wash up in 2019 and 2021", "property values and tourism fall", "the lagoon is given legal personhood in 2022"]
+shared = ["tourism", "food price"]
+lever = "Enforce the irrigation limits"
+bottom = ["marine life", "livelihoods"]
+
+# ---------------------------------------------------------------- Russia and Central Asia
+[[card]]
+id = "aral-sea"
+title = "The Aral Sea"
+region = "Russia and Central Asia"
+where = "Kazakhstan and Uzbekistan"
+at = [45.0, 59.6]
+action = "The Amu Darya and Syr Darya diverted to irrigate cotton"
+actors = ["Soviet planners", "cotton farms", "fishing towns", "the two republics"]
+chain = ["the sea shrinks to a fraction", "salinity kills the fish; the fishery and canneries close", "ships left in the desert", "salt and pesticide dust blows off the dry bed", "respiratory and other illness downwind", "summers hotter and winters colder", "a dam restores the small northern part"]
+shared = ["cotton price"]
+lever = "Leave enough river for the sea"
+bottom = ["marine life", "livelihoods", "health"]
+
+[[card]]
+id = "permafrost-thaw"
+title = "Ground that was frozen"
+region = "Russia and Central Asia"
+where = "Siberia"
+at = [69.3, 88.2]
+action = "Global warming, fastest in the Arctic"
+actors = ["Arctic cities", "oil, gas and mining companies", "reindeer herders"]
+chain = ["permafrost thaws", "foundations, pipelines and tanks fail, as in the 2020 Norilsk diesel spill", "thaw lakes and craters form", "ancient carbon decays to carbon dioxide and methane", "more warming"]
+shared = ["temperature", "carbon", "methane", "tipping: permafrost"]
+lever = "Global emissions"
+bottom = ["carbon", "infrastructure", "river life"]
+
+[[card]]
+id = "siberian-fires"
+title = "Fires in the taiga"
+region = "Russia and Central Asia"
+where = "Sakha (Yakutia)"
+at = [63.0, 125.0]
+action = "Warming and drying; remote fires left to burn"
+actors = ["forest service", "villages", "logging companies"]
+chain = ["record heat", "larch forest and peat burn across millions of hectares", "smoke reaches the pole and cities", "burned ground thaws deeper", "carbon released"]
+shared = ["temperature", "carbon", "tipping: permafrost"]
+lever = "Fund firefighting in the zones now left alone"
+bottom = ["forest", "carbon", "health"]
+
+[[card]]
+id = "virgin-lands"
+title = "The Virgin Lands"
+region = "Russia and Central Asia"
+where = "Northern Kazakhstan steppe"
+at = [52.0, 68.0]
+action = "Tens of millions of hectares of steppe ploughed for wheat from 1954"
+actors = ["Soviet leadership", "settler farm workers", "pastoralists"]
+chain = ["bumper first harvests", "soil dries and loosens", "wind erosion and dust storms in the early 1960s", "yields fall", "much land later abandoned", "steppe wildlife loses range"]
+shared = ["grain price", "drought"]
+lever = "Plough only the better soils; keep cover"
+bottom = ["soil", "wildlife"]
+
+[[card]]
+id = "caspian-falling"
+title = "A falling inland sea"
+region = "Russia and Central Asia"
+where = "Northern Caspian"
+at = [45.5, 51.0]
+action = "Warming raises evaporation; dams and withdrawals on the Volga"
+actors = ["Volga dam operators", "ports and oil fields", "sturgeon and seal fisheries"]
+chain = ["sea level falls", "the shallow north retreats by kilometres", "seal pupping ice and sturgeon spawning grounds lost", "ports and channels need dredging"]
+shared = ["temperature", "river flow"]
+lever = "Guarantee Volga flow to the delta"
+bottom = ["wildlife", "trade"]
+
+# ---------------------------------------------------------------- Middle East and North Africa
+[[card]]
+id = "syria-drought"
+title = "Drought, wells and the cities"
+region = "Middle East and North Africa"
+where = "North-east Syria"
+at = [36.0, 40.0]
+action = "Groundwater overdrawn for wheat and cotton; subsidies cut; then the 2006 to 2010 drought"
+actors = ["farmers and herders", "the state", "host cities"]
+chain = ["wells and rivers fail", "herds die and harvests collapse", "hundreds of thousands move to city edges", "pressure on jobs, water and housing", "unrest in 2011"]
+shared = ["drought", "temperature", "food price", "migration"]
+lever = "Manage groundwater before the drought"
+bottom = ["livelihoods", "displaced people"]
+note = "How much the drought contributed to the uprising is disputed."
+
+[[card]]
+id = "mesopotamian-marshes"
+title = "The marshes and the salt"
+region = "Middle East and North Africa"
+where = "Southern Iraq"
+at = [31.0, 47.2]
+action = "Marshes drained in the 1990s; dams upstream in Turkey, Syria and Iran"
+actors = ["upstream dam builders", "the Iraqi state", "Marsh Arabs", "Basra's residents"]
+chain = ["marsh dries; reeds, fish and buffalo herding go", "partial reflooding after 2003", "low river flow lets sea water up the Shatt al-Arab", "Basra's water turns salty; mass illness in 2018", "date palms die", "protests"]
+shared = ["river flow", "drought", "migration"]
+lever = "A flow-sharing treaty"
+bottom = ["wildlife", "water", "health"]
+
+[[card]]
+id = "nile-delta"
+title = "A delta without its silt"
+region = "Middle East and North Africa"
+where = "Nile delta, Egypt"
+at = [31.3, 31.0]
+action = "The Aswan High Dam holds back the flood and its sediment"
+actors = ["the Egyptian state", "delta farmers", "coastal fishers", "upstream dam builders"]
+chain = ["flood control, power and year-round irrigation gained", "no new silt: the coast erodes", "farmers buy fertiliser", "the offshore sardine fishery collapses when the nutrients stop", "the delta sinks as the sea rises; salt moves inland"]
+shared = ["sea level", "river flow", "food price"]
+lever = "None cheap; sediment bypass, coastal defence"
+bottom = ["coast", "food", "marine life"]
+
+[[card]]
+id = "saudi-wheat"
+title = "Wheat from fossil water"
+region = "Middle East and North Africa"
+where = "Central Saudi Arabia"
+at = [26.3, 43.8]
+action = "Subsidised wheat grown on groundwater that does not recharge"
+actors = ["the state", "agribusiness", "dairy firms"]
+chain = ["the kingdom becomes a wheat exporter in the 1980s", "aquifers drawn down by most of their store", "wheat growing ended by 2016", "the country buys grain and leases farmland abroad, including alfalfa in Arizona"]
+shared = ["grain price", "water"]
+lever = "Never start"
+bottom = ["water"]
+
+[[card]]
+id = "dead-sea"
+title = "The Dead Sea falling"
+region = "Middle East and North Africa"
+where = "Jordan, Israel, Palestine"
+at = [31.5, 35.5]
+action = "The Jordan River diverted upstream; mineral works evaporate the southern basin"
+actors = ["water authorities of three governments", "potash companies", "resorts and farms"]
+chain = ["the level falls about a metre a year", "fresh groundwater dissolves buried salt", "thousands of sinkholes open", "roads, farms and resorts abandoned"]
+shared = ["river flow", "tourism"]
+lever = "Return water to the Jordan"
+bottom = ["water", "livelihoods"]
+
+[[card]]
+id = "lake-urmia"
+title = "Lake Urmia"
+region = "Middle East and North Africa"
+where = "North-west Iran"
+at = [37.7, 45.3]
+action = "Dams on the feeder rivers and tens of thousands of wells for irrigation"
+actors = ["farmers", "dam-building ministries", "nearby cities"]
+chain = ["the lake shrinks to a small part of its area", "brine shrimp and the flamingos that eat them go", "salt storms off the dry bed", "crops and lungs damaged downwind", "protests"]
+shared = ["drought", "temperature"]
+lever = "Cut irrigated area in the basin"
+bottom = ["wildlife", "health", "water"]
+
+# ---------------------------------------------------------------- Sub-Saharan Africa
+[[card]]
+id = "lake-chad"
+title = "Lake Chad"
+region = "Sub-Saharan Africa"
+where = "Chad, Niger, Nigeria, Cameroon"
+at = [13.2, 14.2]
+action = "The Sahel droughts of the 1970s and 1980s, with irrigation withdrawals"
+actors = ["fishers", "herders", "farmers", "four governments", "armed groups"]
+chain = ["the lake shrinks to a tenth of its 1960s area", "fishers, herders and farmers compete for what is left", "livelihoods fail", "armed groups recruit", "millions displaced"]
+shared = ["rainfall", "migration", "conflict"]
+lever = "Shared management of the basin"
+bottom = ["livelihoods", "displaced people"]
+note = "The lake has partly recovered; the link to conflict is disputed."
+
+[[card]]
+id = "lake-victoria-perch"
+title = "The Nile perch"
+region = "Sub-Saharan Africa"
+where = "Lake Victoria"
+at = [-1.0, 33.0]
+action = "A large predator introduced in the 1950s to improve the fishery"
+actors = ["colonial fisheries officers", "export processors", "lakeside fishers", "women who dried the small native fish"]
+chain = ["hundreds of native cichlid species go extinct", "an export fillet industry booms", "local people can no longer afford the fish", "forest cut to smoke the oily perch", "algae-eating fish gone; the lake turns green and loses oxygen", "water hyacinth chokes the ports"]
+shared = ["fish price"]
+lever = "Do not introduce it"
+bottom = ["wildlife", "food"]
+
+[[card]]
+id = "west-africa-fish"
+title = "Other people's fleets"
+region = "Sub-Saharan Africa"
+where = "Senegal, Mauritania, The Gambia"
+at = [14.7, -17.5]
+action = "Foreign industrial fleets and fishmeal factories take the small coastal fish"
+actors = ["distant-water fleets", "fishmeal factories", "governments selling access", "pirogue fishers", "women fish processors"]
+chain = ["sardinella stocks fall", "local catches and the staple fish get scarce and dear", "processors lose their trade", "young fishers take their boats to the Canary Islands as migrants"]
+shared = ["fishmeal price", "migration"]
+lever = "Reserve the small pelagics for people"
+bottom = ["marine life", "food", "displaced people"]
+
+[[card]]
+id = "sahel-regreening"
+title = "Trees the farmers let grow"
+region = "Sub-Saharan Africa"
+where = "Maradi and Zinder, Niger"
+at = [13.5, 8.0]
+action = "After the droughts, farmers protect tree stumps that resprout in their fields"
+actors = ["smallholders", "aid workers", "forest service that once owned every tree"]
+chain = ["millions of hectares regain tree cover", "soil shaded and fertilised", "grain yields rise", "fodder and firewood close to home", "villages weather later droughts better"]
+shared = ["rainfall", "food price"]
+lever = "Give farmers ownership of the trees on their land"
+bottom = ["soil", "food", "livelihoods"]
+note = "A case of keeping and rebuilding; include it as a positive card."
+
+[[card]]
+id = "niger-delta-oil"
+title = "Oil in the creeks"
+region = "Sub-Saharan Africa"
+where = "Niger Delta, Nigeria"
+at = [4.8, 6.9]
+action = "Decades of pipeline spills and gas flaring"
+actors = ["oil majors", "the national oil company", "delta communities", "militants and oil thieves"]
+chain = ["mangroves and creeks coated", "fishing and farming fail", "drinking water contaminated", "militancy, sabotage and illegal refining", "more spills"]
+shared = ["oil price", "conflict"]
+lever = "Clean up and maintain the pipelines"
+bottom = ["marine life", "health", "livelihoods"]
+
+[[card]]
+id = "madagascar-red-rivers"
+title = "Red rivers"
+region = "Sub-Saharan Africa"
+where = "Madagascar highlands and west coast"
+at = [-16.0, 46.5]
+action = "Forest burned for hill rice and pasture"
+actors = ["subsistence farmers", "charcoal and rosewood traders"]
+chain = ["lemurs and other endemic species lose habitat", "hillsides gully", "rivers run red with soil", "paddies and estuaries silt up", "coastal reefs smothered", "less rice, more clearing"]
+shared = ["food price", "drought"]
+lever = "Secure rice yields on existing land"
+bottom = ["wildlife", "soil", "food"]
+
+[[card]]
+id = "empty-forest"
+title = "Roads into the forest"
+region = "Sub-Saharan Africa"
+where = "Congo Basin"
+at = [1.5, 16.0]
+action = "Logging and mining roads open the interior to commercial hunting"
+actors = ["logging and mining firms", "commercial hunters", "city bushmeat markets"]
+chain = ["large animals hunted out though the trees stand", "elephants and primates no longer spread seeds", "the forest's make-up and carbon store change", "more contact between people and wildlife disease"]
+shared = ["carbon", "disease"]
+lever = "Control hunting along concession roads"
+bottom = ["wildlife", "carbon"]
+
+# ---------------------------------------------------------------- South Asia
+[[card]]
+id = "india-vultures"
+title = "Vultures and a cattle painkiller"
+region = "South Asia"
+where = "India, Pakistan, Nepal"
+at = [26.5, 80.5]
+action = "Diclofenac given to cattle; vultures eating the carcasses die of kidney failure"
+actors = ["drug makers", "vets and farmers", "tanners and bone collectors", "Parsi community"]
+chain = ["vulture numbers fall by more than nine tenths in a decade", "carcasses lie uneaten", "feral dogs and rats multiply", "more dog bites and rabies deaths", "water fouled", "the drug banned for animals in 2006; recovery is slow"]
+shared = ["disease"]
+lever = "Use the safe alternative drug"
+bottom = ["wildlife deaths", "deaths", "health"]
+
+[[card]]
+id = "punjab-water-smoke"
+title = "Free power, falling water, autumn smoke"
+region = "South Asia"
+where = "Punjab and Haryana, India"
+at = [30.6, 75.8]
+action = "Guaranteed prices for rice and wheat and free electricity for pumps"
+actors = ["farmers", "state governments", "the procurement system", "Delhi's residents"]
+chain = ["rice grown where it does not belong", "the water table falls about a metre a year in places", "a law delays planting to save water", "the gap before wheat sowing shrinks to days", "farmers burn the rice stubble", "smoke settles over Delhi each November", "illness and early deaths"]
+shared = ["grain price", "electricity", "air"]
+lever = "Pay the same guarantee for other crops"
+bottom = ["water", "health", "deaths"]
+
+[[card]]
+id = "bengal-salt"
+title = "Salt in the delta"
+region = "South Asia"
+where = "South-west Bangladesh"
+at = [22.4, 89.3]
+action = "Embankments, upstream diversion of the Ganges, and brackish shrimp ponds, under a rising sea"
+actors = ["shrimp farm owners", "rice farmers", "upstream barrage operators"]
+chain = ["salt water held on the land", "rice and trees die around the ponds", "drinking water turns salty; blood pressure problems in pregnancy", "fewer jobs than rice gave", "families move to Dhaka's slums", "the Sundarbans mangrove thins"]
+shared = ["sea level", "storms", "shrimp price", "river flow", "migration"]
+lever = "Keep shrimp out of the rice polders"
+bottom = ["food", "health", "displaced people"]
+
+[[card]]
+id = "himalaya-ice"
+title = "Himalayan ice"
+region = "South Asia"
+where = "Hindu Kush, Karakoram and Himalaya"
+at = [28.0, 86.8]
+action = "Global warming, and soot on the snow"
+actors = ["mountain villages", "hydropower developers", "Indus basin irrigators"]
+chain = ["glaciers thin", "meltwater lakes grow behind loose moraine", "outburst floods destroy valleys and dams", "summer flow rises, then declines", "the Indus irrigation system loses its buffer"]
+shared = ["temperature", "river flow", "electricity", "food price"]
+lever = "Global emissions; locally, lake drainage and warning systems"
+bottom = ["deaths", "water", "food"]
+
+[[card]]
+id = "indus-delta"
+title = "A delta the river no longer reaches"
+region = "South Asia"
+where = "Sindh, Pakistan"
+at = [24.1, 67.6]
+action = "Barrages and canals upstream take nearly all the Indus"
+actors = ["upstream irrigators", "the water authority", "delta fishers and farmers"]
+chain = ["little fresh water or silt reaches the sea", "the sea moves inland over farmland", "mangroves shrink", "fish and shrimp nurseries lost", "villages abandoned for Karachi"]
+shared = ["river flow", "sea level", "migration"]
+lever = "A guaranteed flow below the last barrage"
+bottom = ["coast", "marine life", "displaced people"]
+
+[[card]]
+id = "sri-lanka-fertiliser"
+title = "Organic overnight"
+region = "South Asia"
+where = "Sri Lanka"
+at = [7.5, 80.7]
+action = "Synthetic fertiliser and pesticide imports banned at once in 2021"
+actors = ["the government", "rice and tea growers"]
+chain = ["rice yields fall by a large fraction", "a rice exporter must import", "tea, the main export, falls", "foreign currency runs out faster", "ban reversed in months", "shortages, protests, a government falls in 2022"]
+shared = ["food price", "politics"]
+lever = "Phase it over years"
+bottom = ["food", "livelihoods"]
+note = "A well-meant ecological policy applied without transition; the crisis had other causes too."
+
+# ---------------------------------------------------------------- East Asia
+[[card]]
+id = "four-pests"
+title = "The sparrow campaign"
+region = "East Asia"
+where = "China, 1958"
+at = [34.0, 113.0]
+action = "A national campaign to exterminate sparrows as grain thieves"
+actors = ["the state", "mobilised citizens", "ornithologists who objected"]
+chain = ["sparrows nearly wiped out", "the insects they ate multiply", "locusts and other pests take more grain than the birds did", "harvests fall during the Great Leap Forward famine"]
+shared = ["food"]
+lever = "Listen to the ornithologists"
+bottom = ["wildlife deaths", "deaths", "food"]
+note = "One contributor among several to the famine."
+
+[[card]]
+id = "loess-plateau"
+title = "The Loess Plateau, down and up"
+region = "East Asia"
+where = "Shaanxi, China"
+at = [36.6, 109.5]
+action = "Centuries of grazing and slope farming; then terracing and a grazing ban from the 1990s"
+actors = ["hill farmers", "the state forestry programme", "downstream cities"]
+chain = ["soil erodes into the Yellow River, which silts and floods", "restoration pays farmers to retire slopes", "green cover returns and incomes rise", "sediment in the river falls sharply", "planted trees use water and river flow falls too"]
+shared = ["river flow", "food"]
+lever = "Restore with grass and shrubs where trees would drink the river"
+bottom = ["soil", "livelihoods", "water"]
+
+[[card]]
+id = "yangtze"
+title = "The Yangtze's large animals"
+region = "East Asia"
+where = "Yangtze River, China"
+at = [30.5, 114.3]
+action = "Dams, heavy fishing, ship traffic and pollution"
+actors = ["dam companies", "river fishers", "shipping", "the fisheries ministry"]
+chain = ["the river dolphin declared functionally extinct in 2006", "the paddlefish extinct", "sturgeon cannot reach spawning grounds", "catches collapse", "a ten-year fishing ban from 2020 retires a hundred thousand boats", "the delta receives less sediment"]
+shared = ["electricity", "river flow"]
+lever = "Fish passages and the ban, decades earlier"
+bottom = ["wildlife deaths", "livelihoods"]
+
+[[card]]
+id = "yellow-sea-flats"
+title = "Mudflats and the flyway"
+region = "East Asia"
+where = "Yellow Sea coast, China and Korea"
+at = [34.5, 120.5]
+action = "Tidal flats walled off and filled for industry, farming and ports"
+actors = ["provincial governments", "developers", "countries along the flyway from Siberia to Australia"]
+chain = ["most of the flats lost in fifty years", "migrating shorebirds find no place to refuel", "populations fall along the whole flyway, counted on Australian beaches", "shellfish beds and storm buffering lost"]
+shared = ["sea level", "storms"]
+lever = "Protect the remaining flats, as China began to in 2018"
+bottom = ["wildlife deaths", "coast"]
+
+[[card]]
+id = "north-china-plain"
+title = "The North China Plain's water"
+region = "East Asia"
+where = "Hebei, Beijing, Tianjin"
+at = [38.0, 115.5]
+action = "Wheat irrigation and cities pumping groundwater far above recharge"
+actors = ["wheat farmers", "city utilities", "the south-to-north transfer project"]
+chain = ["a deep cone of depletion", "land subsides", "rivers and wetlands dry", "water piped from the Yangtze basin a thousand kilometres away", "people moved for the canals"]
+shared = ["grain price", "river flow"]
+lever = "Fallow winter wheat in the driest counties"
+bottom = ["water"]
+
+[[card]]
+id = "mongolia-cashmere"
+title = "Cashmere and the grass"
+region = "East Asia"
+where = "Mongolia"
+at = [46.5, 103.0]
+action = "Goat herds multiplied after 1990 for the cashmere market"
+actors = ["herders", "cashmere traders and brands", "the state"]
+chain = ["goats pull grass by the root", "pasture degrades and blows", "dust storms reach Beijing and Korea", "a harsh winter after a dry summer kills millions of weakened animals", "ruined herders move to the tent districts of Ulaanbaatar", "coal stoves there foul the city's air"]
+shared = ["cashmere price", "temperature", "migration", "air"]
+lever = "Pay for quality, not head count"
+bottom = ["soil", "livelihoods", "health"]
+
+[[card]]
+id = "china-pork-soy"
+title = "Pork here, soy there"
+region = "East Asia"
+where = "China's feed demand, felt in Brazil"
+at = [30.0, 112.0]
+action = "A growing appetite for pork fed on imported soy"
+actors = ["pig farms", "feed companies", "commodity traders", "Brazilian soy growers"]
+chain = ["soy imports rise severalfold", "the frontier advances in the Cerrado and Amazon", "a trade war in 2018 shifts yet more buying to Brazil", "swine fever in 2018 culls the herd and briefly cuts demand"]
+shared = ["soy price", "fishmeal price"]
+lever = "Feed standards and traceable soy"
+bottom = ["forest", "food price"]
+note = "A card whose cause and effect are a hemisphere apart; it exists to carry the link."
+
+# ---------------------------------------------------------------- Southeast Asia
+[[card]]
+id = "indonesia-peat"
+title = "Drained peat and the haze"
+region = "Southeast Asia"
+where = "Sumatra and Kalimantan, Indonesia"
+at = [-2.3, 113.9]
+action = "Peat swamp forest drained and cleared for oil palm and pulpwood"
+actors = ["plantation companies", "smallholders", "traders and consumer brands", "neighbouring governments"]
+chain = ["dry peat burns underground in El Niño years", "haze over Indonesia, Singapore and Malaysia for weeks in 1997 and 2015", "schools and airports close; many early deaths", "carbon release rivalling a large country's annual emissions", "orangutan habitat gone", "drained peat sinks and floods"]
+shared = ["El Niño", "palm oil price", "carbon", "air"]
+lever = "Keep the peat wet"
+bottom = ["wildlife deaths", "deaths", "carbon", "forest"]
+
+[[card]]
+id = "mekong-dams"
+title = "The Mekong's pulse"
+region = "Southeast Asia"
+where = "Mekong River: China, Laos, Cambodia, Vietnam"
+at = [12.9, 104.1]
+action = "Dams on the mainstream and tributaries; sand dredged from the bed"
+actors = ["dam developers and power buyers", "sand miners", "Tonle Sap fishers", "delta rice farmers"]
+chain = ["the flood pulse that reverses the Tonle Sap weakens", "fish cannot migrate; the catch that feeds Cambodia falls", "sediment trapped upstream", "the delta erodes and sinks", "salt water reaches farther inland in dry years", "rice lost"]
+shared = ["El Niño", "electricity", "rice price", "sea level"]
+lever = "Site dams off the mainstream"
+bottom = ["food", "marine life", "coast"]
+
+[[card]]
+id = "asia-mangrove-shrimp"
+title = "Mangroves for shrimp"
+region = "Southeast Asia"
+where = "Thailand, Vietnam, Indonesia, the Philippines"
+at = [8.4, 99.9]
+action = "Mangrove converted to shrimp ponds for export"
+actors = ["pond owners", "exporters and retailers", "coastal fishers", "development lenders who financed it"]
+chain = ["ponds profitable for a few years", "disease and acid soil end them", "abandoned ponds grow nothing", "the farmer clears the next stand", "coastal fish and crab catches fall", "storm surge reaches villages unbroken", "buried carbon released"]
+shared = ["shrimp price", "storms", "sea level", "carbon"]
+lever = "Do not cut; or farm shrimp among standing mangrove"
+bottom = ["marine life", "livelihoods", "deaths", "coast", "carbon"]
+
+[[card]]
+id = "jakarta-sinking"
+title = "A capital sinking"
+region = "Southeast Asia"
+where = "Jakarta, Indonesia"
+at = [-6.1, 106.8]
+action = "Households and businesses pump groundwater because piped water does not reach them"
+actors = ["residents and businesses", "the water utility", "the national government"]
+chain = ["north Jakarta subsides by centimetres a year", "floods from sea and river worsen", "a sea wall is built and itself sinks", "the capital is moved to Borneo", "forest cleared for the new city"]
+shared = ["sea level", "forest"]
+lever = "Piped water for everyone"
+bottom = ["homes", "displaced people"]
+
+[[card]]
+id = "reef-blast-fishing"
+title = "Dynamite and cyanide on the reef"
+region = "Southeast Asia"
+where = "Philippines and eastern Indonesia"
+at = [9.8, 123.4]
+action = "Blast fishing, and cyanide for the live reef fish trade"
+actors = ["poor fishers", "live-fish buyers for restaurants abroad", "village councils"]
+chain = ["reef framework shattered", "catch falls within years", "fishers go farther or blast more", "villages that close a small area to fishing see the catch return around it"]
+shared = ["sea temperature", "fish price"]
+lever = "Community-run no-take areas"
+bottom = ["marine life", "food"]
+
+[[card]]
+id = "sand-mining"
+title = "Sand"
+region = "Southeast Asia"
+where = "Mekong delta, Cambodia; Indonesian islands"
+at = [10.3, 105.6]
+action = "River and sea sand dredged for concrete and land reclamation"
+actors = ["dredgers", "construction industry", "Singapore's reclamation", "riverbank villages"]
+chain = ["river beds deepen by metres", "banks and houses collapse into the river", "the delta coast retreats", "salt intrudes farther", "small islands shrink"]
+shared = ["sea level", "housing"]
+lever = "License by the river's sediment budget"
+bottom = ["homes", "coast"]
+
+# ---------------------------------------------------------------- Oceania, the oceans and the poles
+[[card]]
+id = "great-barrier-reef"
+title = "Bleaching on the Great Barrier Reef"
+region = "Oceania, oceans and poles"
+where = "Queensland, Australia"
+at = [-16.5, 145.8]
+action = "Ocean warming, with farm runoff"
+actors = ["coal exporters", "cane and cattle farmers", "reef tourism operators", "the marine park authority"]
+chain = ["marine heatwaves bleach the reef repeatedly since 2016", "corals die where heat persists", "fewer years between events than corals need to regrow", "reef fish decline", "tourism jobs at risk"]
+shared = ["sea temperature", "El Niño", "tourism", "tipping: coral reefs"]
+lever = "Global emissions; locally, water quality"
+bottom = ["marine life", "livelihoods"]
+
+[[card]]
+id = "murray-darling"
+title = "The Darling stops flowing"
+region = "Oceania, oceans and poles"
+where = "Murray-Darling basin, Australia"
+at = [-32.4, 142.4]
+action = "Irrigation, notably cotton, extracts most of the flow; then drought"
+actors = ["irrigators", "basin authority", "river towns", "Aboriginal nations"]
+chain = ["the river shrinks to pools", "algae bloom and crash", "a million fish die at Menindee in 2019, and more in 2023", "towns truck in drinking water", "the river mouth needs dredging to stay open"]
+shared = ["drought", "El Niño", "cotton price"]
+lever = "Recover water for the river as the basin plan set out"
+bottom = ["wildlife deaths", "water"]
+
+[[card]]
+id = "australia-introductions"
+title = "Rabbits, foxes, toads"
+region = "Oceania, oceans and poles"
+where = "Australia"
+at = [-30.0, 141.0]
+action = "Animals introduced for sport, and cane toads in 1935 to control a beetle"
+actors = ["colonial settlers", "sugar industry scientists", "pastoralists"]
+chain = ["rabbits strip pasture and seedlings; soil erodes", "foxes and cats take small native mammals; many extinctions", "toads did not eat the beetle and poison the predators that eat them", "a virus released against rabbits works, then fades"]
+shared = ["drought"]
+lever = "Do not introduce; quarantine"
+bottom = ["wildlife deaths", "soil"]
+
+[[card]]
+id = "black-summer"
+title = "Black Summer"
+region = "Oceania, oceans and poles"
+where = "South-eastern Australia, 2019 to 2020"
+at = [-36.0, 149.5]
+action = "Record heat and drought on fire-prone forest"
+actors = ["fire services", "rural towns", "insurers"]
+chain = ["fires burn an area the size of a country", "smoke blankets Sydney and Canberra for weeks; hundreds of early deaths", "an estimated billions of animals killed or displaced", "rainforest that had not burned before burns", "smoke fertilises algae across the Southern Ocean"]
+shared = ["temperature", "drought", "carbon", "air"]
+lever = "Global emissions; locally, cultural burning"
+bottom = ["wildlife deaths", "deaths", "forest"]
+
+[[card]]
+id = "atoll-freshwater"
+title = "Atolls and their fresh water"
+region = "Oceania, oceans and poles"
+where = "Tuvalu, Kiribati, Marshall Islands"
+at = [-8.5, 179.2]
+action = "Sea-level rise"
+actors = ["island governments", "Australia and New Zealand", "large emitters"]
+chain = ["king tides wash over the land more often", "salt enters the thin freshwater lens", "taro pits and wells spoiled", "people depend on rain tanks and imports", "a treaty offers Tuvaluans residence in Australia"]
+shared = ["sea level", "storms", "migration"]
+lever = "Global emissions"
+bottom = ["water", "food", "displaced people"]
+
+[[card]]
+id = "nauru-phosphate"
+title = "An island mined out"
+region = "Oceania, oceans and poles"
+where = "Nauru"
+at = [-0.53, 166.93]
+action = "Phosphate strip-mined for a century to fertilise Australian and New Zealand farms"
+actors = ["colonial phosphate commission", "the Nauruan state", "farmers abroad"]
+chain = ["four fifths of the island left as bare limestone pinnacles", "brief great wealth per head", "the trust fund lost", "imported food; very high rates of diabetes", "the country earns its living hosting an offshore detention centre"]
+shared = ["fertiliser price"]
+lever = "Mine slower, rehabilitate, save"
+bottom = ["soil", "health", "livelihoods"]
+
+[[card]]
+id = "southern-ocean-whales-krill"
+title = "Whales, krill and iron"
+region = "Oceania, oceans and poles"
+where = "Southern Ocean"
+at = [-60.0, -45.0]
+action = "Industrial whaling removed most great whales; now a krill fishery and shrinking sea ice"
+actors = ["whaling nations", "krill trawlers for fish feed and supplements", "the Antarctic marine commission"]
+chain = ["whales no longer bring iron to the surface in their dung", "less plankton growth and, oddly, less krill", "sea ice that shelters young krill declines", "penguins and seals near the fishing grounds find less", "whales recover slowly under the moratorium"]
+shared = ["sea temperature", "fishmeal price", "carbon"]
+lever = "Close krill fishing near the colonies"
+bottom = ["wildlife", "carbon"]
+note = "The whale iron cycle is a hypothesis with some support."
+
+[[card]]
+id = "arctic-sea-ice"
+title = "Arctic sea ice"
+region = "Oceania, oceans and poles"
+where = "Arctic Ocean and the Alaskan coast"
+at = [66.3, -166.1]
+action = "Global warming"
+actors = ["coastal Indigenous villages", "shipping and oil companies", "Arctic states"]
+chain = ["summer ice shrinks", "dark water absorbs more heat", "polar bears and walrus lose their platform", "storms reach thawing shores; villages erode and must move", "new shipping routes and drilling open"]
+shared = ["temperature", "sea level", "tipping: Arctic sea ice"]
+lever = "Global emissions"
+bottom = ["wildlife", "displaced people"]
+
+[[card]]
+id = "ozone-layer"
+title = "The ozone layer"
+region = "Oceania, oceans and poles"
+where = "Antarctic stratosphere"
+at = [-75.0, 0.0]
+action = "CFCs from refrigeration and spray cans"
+actors = ["chemical companies", "atmospheric scientists", "the parties to the Montreal Protocol"]
+chain = ["chlorine destroys ozone; a hole opens each spring", "more ultraviolet reaches the south", "a treaty in 1987 phases the chemicals out", "industry substitutes within years", "the layer is on course to recover this century", "the phase-out also avoided a large share of warming"]
+shared = ["temperature"]
+lever = "Already pulled"
+bottom = ["health", "wildlife"]
+note = "The card for a lever that worked."
