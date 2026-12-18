@@ -522,7 +522,7 @@ impl Module for People {
                     ctx.report("regions.people", "people", world);
                     ctx.report("regions.life_expectancy", "yr", world_life);
                     ctx.report("regions.food_per_person", "kg/person/yr", food.iter().zip(&self.people).map(|(a, b)| a * b).sum::<f64>() / world);
-                    ctx.report("regions.people_short_of_food", "people", (0..n).filter(|i| food[*i] < self.subsistence).map(|i| self.people[i]).sum::<f64>() + 0.0);
+                    ctx.report("regions.people_short_of_food", "people", (0..n).filter(|i| food[*i] < self.subsistence).map(|i| self.people[i]).sum::<f64>().round() + 0.0);
                     let mut order: Vec<usize> = (0..n).collect();
                     order.sort_by(|a, b| income[*a].partial_cmp(&income[*b]).unwrap());
                     let (mut seen, mut low, mut low_n, mut high, mut high_n) = (0.0, 0.0, 0.0, 0.0, 0.0);

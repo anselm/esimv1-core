@@ -3,7 +3,7 @@
 <!-- author: Claude -->
 <!-- ordered-by: Anselm -->
 <!-- written: 2026-11-14 -->
-<!-- revised: 2026-11-26 -->
+<!-- revised: 2026-12-18 -->
 <!-- revision: 1 -->
 # Pages written in HTML
 
@@ -30,6 +30,7 @@ run shares one moment in time, so one timeline moves them all.
 | Tag | What it draws |
 |---|---|
 | `<esim-scene>` | The place in three dimensions, with the model's parts by layer. |
+| `<esim-bioregions>` | A globe of the land in bioregions, coloured by this run at the moment shown (years of life, food, land under crops). For runs of the regions family; it reads the site's `places-<run>.json`, which the hub's build script writes. |
 | `<esim-regions>` | The world's countries on a flat map, filled by their score at the moment shown. For runs with a regions module. |
 | `<esim-timeline>` | The bar that moves the moment. Add `play` to start it playing. |
 | `<esim-map field="deaths">` | One map at the moment shown. |
