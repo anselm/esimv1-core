@@ -13,9 +13,9 @@
 //! What it is not. It is not World3. It has one population stock where World3 has four age groups, no
 //! jobs sector, no urban land, and simpler land development. Its table functions are World3's as
 //! recalled from the published model and NOT checked against the book; eighteen constants were then
-//! fitted (least squares on the logarithms of eight series, every fifth year 1900 to 2100) so that the
+//! fitted (least squares on the logarithms of ten series, every fifth year 1900 to 2100) so that the
 //! analogue follows the standard run of pyworld3, an independent implementation used only as an
-//! instrument. The fit's root-mean-square error is 5.5 percent. So a run of the defaults shows that
+//! instrument. The fit's root-mean-square error is 6.4 percent, and the population, the worst of the ten, runs up to a tenth low because one stock has no age structure. So a run of the defaults shows that
 //! this engine integrates the World3 family and reproduces its standard run closely; it adds no
 //! evidence that the standard run is true. The record of what happened since 1970 is the test of that,
 //! and `obs.table` puts it beside the run.
@@ -78,7 +78,7 @@ impl Resources {
     pub fn new(name: &str, p: &toml::Value) -> Result<Resources, String> {
         let initial = param_f64(p, "initial", 1e12);
         Ok(Resources { name: name.into(), steps: Steps::new(p, 1), initial, left: initial,
-            use_max: param_f64(p, "use_max", 7.0), use_scale: param_f64(p, "use_scale", 675.2), use_exp: param_f64(p, "use_exp", 1.505),
+            use_max: param_f64(p, "use_max", 7.0), use_scale: param_f64(p, "use_scale", 768.7), use_exp: param_f64(p, "use_exp", 1.321),
             policy_year: param_f64(p, "policy_year", 4000.0), policy_use: param_f64(p, "policy_use", 1.0),
             renewable_from: param_f64(p, "renewable_from", 4000.0), renewable_years: param_f64(p, "renewable_years", 40.0), renewable_max: param_f64(p, "renewable_max", 0.0), renewable_cost: param_f64(p, "renewable_cost", 0.1),
             output_per_person: 41.5625, people: 1.6e9, said_half: false })
@@ -89,8 +89,8 @@ impl Resources {
             .param("dt_years", param_f64(p, "dt_years", 0.5), "yr", DT_NOTE)
             .param("initial", param_f64(p, "initial", 1e12), "resource units", "the stock in the first year; World3's standard run has 1e12, its second run doubles it")
             .param("use_max", param_f64(p, "use_max", 7.0), "units/person/yr", "the ceiling of use per person (World3's table tops out at 7)")
-            .param("use_scale", param_f64(p, "use_scale", 675.2), "$/person/yr", "fitted: use per person is use_max·(1 − exp(−(output per person / use_scale)^use_exp))")
-            .param("use_exp", param_f64(p, "use_exp", 1.505), "", "fitted")
+            .param("use_scale", param_f64(p, "use_scale", 768.7), "$/person/yr", "fitted: use per person is use_max·(1 − exp(−(output per person / use_scale)^use_exp))")
+            .param("use_exp", param_f64(p, "use_exp", 1.321), "", "fitted")
             .param("policy_year", param_f64(p, "policy_year", 4000.0), "yr", "from this year the policy factor applies; 4000 means never")
             .param("policy_use", param_f64(p, "policy_use", 1.0), "", "resource use per unit of output is multiplied by this from policy_year (0.5: half the resources for the same output)")
             .param("renewable_from", param_f64(p, "renewable_from", 4000.0), "yr", "the year a renewable or recycled substitute begins to replace the finite stock; 4000 means never (World3 has no such thing)")
@@ -166,9 +166,9 @@ impl Capital {
     pub fn new(name: &str, p: &toml::Value) -> Result<Capital, String> {
         Ok(Capital { name: name.into(), steps: Steps::new(p, 2),
             industrial: param_f64(p, "industrial", 2.1e11), service: param_f64(p, "service", 1.44e11),
-            output_ratio: param_f64(p, "output_ratio", 3.0), life_industrial: param_f64(p, "life_industrial", 13.06), life_service: param_f64(p, "life_service", 20.0),
+            output_ratio: param_f64(p, "output_ratio", 3.0), life_industrial: param_f64(p, "life_industrial", 14.13), life_service: param_f64(p, "life_service", 20.0),
             service_ratio: param_f64(p, "service_ratio", 1.0), consumption: param_f64(p, "consumption", 0.43),
-            want_a: param_f64(p, "want_a", 1.368), want_b: param_f64(p, "want_b", 1.067),
+            want_a: param_f64(p, "want_a", 2.931), want_b: param_f64(p, "want_b", 0.8928),
             policy_year: param_f64(p, "policy_year", 4000.0), policy_invest: param_f64(p, "policy_invest", 0.0),
             share_to_resources: 0.05, share_to_farming: 0.1, people: 1.6e9, peak: 0.0, falling: 0, said_peak: false })
     }
@@ -179,12 +179,12 @@ impl Capital {
             .param("industrial", param_f64(p, "industrial", 2.1e11), "$", "industrial capital in the first year (World3's 1900 value)")
             .param("service", param_f64(p, "service", 1.44e11), "$", "service capital in the first year (World3's 1900 value)")
             .param("output_ratio", param_f64(p, "output_ratio", 3.0), "yr", "dollars of industrial capital per dollar of yearly output (World3)")
-            .param("life_industrial", param_f64(p, "life_industrial", 13.06), "yr", "average life of industrial capital (World3 has 14; fitted)")
+            .param("life_industrial", param_f64(p, "life_industrial", 14.13), "yr", "average life of industrial capital (World3 has 14; fitted)")
             .param("life_service", param_f64(p, "life_service", 20.0), "yr", "average life of service capital (World3)")
             .param("service_ratio", param_f64(p, "service_ratio", 1.0), "yr", "dollars of service capital per dollar of yearly service output (World3)")
             .param("consumption", param_f64(p, "consumption", 0.43), "", "the share of industrial output consumed (World3)")
-            .param("want_a", param_f64(p, "want_a", 1.368), "", "fitted: services wanted per person are want_a·(output per person)^want_b")
-            .param("want_b", param_f64(p, "want_b", 1.067), "", "fitted")
+            .param("want_a", param_f64(p, "want_a", 2.931), "", "fitted: services wanted per person are want_a·(output per person)^want_b")
+            .param("want_b", param_f64(p, "want_b", 0.8928), "", "fitted")
             .param("policy_year", param_f64(p, "policy_year", 4000.0), "yr", "from this year the policy applies; 4000 means never")
             .param("policy_invest", param_f64(p, "policy_invest", 0.0), "", "added to the share of output invested from policy_year (negative: deliberately less growth)")
             .subscribe("limits.resources", "{ capital_share }").subscribe("limits.food", "{ share_of_output } the share of industrial output farming asks for").subscribe("limits.people", "{ people }")
@@ -258,10 +258,10 @@ impl Agriculture {
         let fertility = param_f64(p, "fertility", 600.0);
         Ok(Agriculture { name: name.into(), steps: Steps::new(p, 3),
             land: param_f64(p, "land_ha", 9e8), potential, potential0: potential, fertility, fertility0: fertility,
-            want_floor: param_f64(p, "want_floor", 230.0), want_gain: param_f64(p, "want_gain", 964.5), want_scale: param_f64(p, "want_scale", 981.5),
-            yield_a: param_f64(p, "yield_a", 0.1509), yield_b: param_f64(p, "yield_b", 0.8399), yield_max: param_f64(p, "yield_max", 10.0),
-            develop_share: param_f64(p, "develop_share", 0.6232), develop_cost: param_f64(p, "develop_cost", 1000.0), develop_exp: param_f64(p, "develop_exp", 1.336),
-            erosion_e: param_f64(p, "erosion_e", 0.5863), land_life: param_f64(p, "land_life", 6000.0), subsistence: param_f64(p, "subsistence", 230.0),
+            want_floor: param_f64(p, "want_floor", 230.0), want_gain: param_f64(p, "want_gain", 3007.0), want_scale: param_f64(p, "want_scale", 2113.0),
+            yield_a: param_f64(p, "yield_a", 0.2114), yield_b: param_f64(p, "yield_b", 0.696), yield_max: param_f64(p, "yield_max", 10.0),
+            develop_share: param_f64(p, "develop_share", 0.802), develop_cost: param_f64(p, "develop_cost", 1000.0), develop_exp: param_f64(p, "develop_exp", 3.096),
+            erosion_e: param_f64(p, "erosion_e", 3.653e-7), land_life: param_f64(p, "land_life", 6000.0), subsistence: param_f64(p, "subsistence", 230.0),
             policy_year: param_f64(p, "policy_year", 4000.0), policy_yield: param_f64(p, "policy_yield", 1.0),
             inputs_smoothed: None, food_per_person: 270.0, output: 6.65e10, output_per_person: 41.5625, people: 1.6e9, pollution: 0.18, peak: 0.0, said_peak: false, said_hunger: false })
     }
@@ -274,15 +274,15 @@ impl Agriculture {
             .param("fertility", param_f64(p, "fertility", 600.0), "kg/ha/yr", "the soil's yield with no inputs, in vegetable-equivalent kilograms (World3)")
             .param("subsistence", param_f64(p, "subsistence", 230.0), "kg/person/yr", "the food a person needs (World3)")
             .param("want_floor", param_f64(p, "want_floor", 230.0), "kg/person/yr", "food wanted per person at no income")
-            .param("want_gain", param_f64(p, "want_gain", 964.5), "kg/person/yr", "fitted: food wanted is want_floor + want_gain·(1 − exp(−output per person / want_scale))")
-            .param("want_scale", param_f64(p, "want_scale", 981.5), "$/person/yr", "fitted")
-            .param("yield_a", param_f64(p, "yield_a", 0.1509), "", "fitted: inputs multiply yield by 1 + yield_a·(dollars per hectare)^yield_b, up to yield_max")
-            .param("yield_b", param_f64(p, "yield_b", 0.8399), "", "fitted")
+            .param("want_gain", param_f64(p, "want_gain", 3007.0), "kg/person/yr", "fitted: food wanted is want_floor + want_gain·(1 − exp(−output per person / want_scale))")
+            .param("want_scale", param_f64(p, "want_scale", 2113.0), "$/person/yr", "fitted")
+            .param("yield_a", param_f64(p, "yield_a", 0.2114), "", "fitted: inputs multiply yield by 1 + yield_a·(dollars per hectare)^yield_b, up to yield_max")
+            .param("yield_b", param_f64(p, "yield_b", 0.696), "", "fitted")
             .param("yield_max", param_f64(p, "yield_max", 10.0), "", "the ceiling of the yield multiplier (World3's table tops out at 10)")
-            .param("develop_share", param_f64(p, "develop_share", 0.6232), "", "fitted: the share of farm investment going to new land while all potential land remains; it falls in proportion as the land is used up")
+            .param("develop_share", param_f64(p, "develop_share", 0.802), "", "fitted: the share of farm investment going to new land while all potential land remains; it falls in proportion as the land is used up")
             .param("develop_cost", param_f64(p, "develop_cost", 1000.0), "$/ha", "cost of developing a hectare while all potential land remains")
-            .param("develop_exp", param_f64(p, "develop_exp", 1.336), "", "fitted: the cost rises as (starting potential / remaining potential)^develop_exp")
-            .param("erosion_e", param_f64(p, "erosion_e", 0.5863), "", "fitted: the life of land is land_life·1.2·exp(−erosion_e·yield / 600), never under 4 percent of land_life")
+            .param("develop_exp", param_f64(p, "develop_exp", 3.096), "", "fitted: the cost rises as (starting potential / remaining potential)^develop_exp")
+            .param("erosion_e", param_f64(p, "erosion_e", 3.653e-7), "", "fitted: the life of land is land_life·1.2·exp(−erosion_e·yield / 600), never under 4 percent of land_life (the fit put it near zero, so erosion here does not speed up with yield)")
             .param("land_life", param_f64(p, "land_life", 6000.0), "yr", "the life of farmland at 1900 yields (World3)")
             .param("policy_year", param_f64(p, "policy_year", 4000.0), "yr", "from this year the policy factor applies; 4000 means never")
             .param("policy_yield", param_f64(p, "policy_yield", 1.0), "", "the yield multiplier is multiplied by this from policy_year (better farming for the same inputs)")
@@ -373,7 +373,7 @@ impl Pollution {
     pub fn new(name: &str, p: &toml::Value) -> Result<Pollution, String> {
         let (stock, unit) = (param_f64(p, "initial", 2.5e7), param_f64(p, "unit_1970", 1.36e8));
         Ok(Pollution { name: name.into(), steps: Steps::new(p, 4), stock, unit_1970: unit, delay: param_f64(p, "delay_years", 20.0),
-            from_industry: param_f64(p, "from_industry", 0.02047), from_farming: param_f64(p, "from_farming", 0.001148),
+            from_industry: param_f64(p, "from_industry", 0.02156), from_farming: param_f64(p, "from_farming", 0.0008938),
             policy_year: param_f64(p, "policy_year", 4000.0), policy_pollution: param_f64(p, "policy_pollution", 1.0),
             stages: None, index: stock / unit, people: 1.6e9, use_per_person: 0.0, inputs_per_ha: 5.0, land: 9e8, peak: 0.0, said_peak: false })
     }
@@ -384,8 +384,8 @@ impl Pollution {
             .param("initial", param_f64(p, "initial", 2.5e7), "pollution units", "the stock in the first year (World3's 1900 value)")
             .param("unit_1970", param_f64(p, "unit_1970", 1.36e8), "pollution units", "the stock World3 had in 1970, which is the index's 1")
             .param("delay_years", param_f64(p, "delay_years", 20.0), "yr", "between making pollution and its appearing, as three stages in a row (World3)")
-            .param("from_industry", param_f64(p, "from_industry", 0.02047), "", "fitted: the share of resource use that becomes persistent pollution (World3 has 0.02), then times 0.1 toxicity and a persistence of 10")
-            .param("from_farming", param_f64(p, "from_farming", 0.001148), "", "fitted: the share of farm inputs that becomes persistent pollution (World3 has 0.001)")
+            .param("from_industry", param_f64(p, "from_industry", 0.02156), "", "fitted: the share of resource use that becomes persistent pollution (World3 has 0.02), then times 0.1 toxicity and a persistence of 10")
+            .param("from_farming", param_f64(p, "from_farming", 0.0008938), "", "fitted: the share of farm inputs that becomes persistent pollution (World3 has 0.001)")
             .param("policy_year", param_f64(p, "policy_year", 4000.0), "yr", "from this year the policy factor applies; 4000 means never")
             .param("policy_pollution", param_f64(p, "policy_pollution", 1.0), "", "pollution made per unit of activity is multiplied by this from policy_year")
             .subscribe("limits.resources", "{ use_per_person }").subscribe("limits.food", "{ inputs_per_ha, land_ha }").subscribe("limits.people", "{ people }")
@@ -452,8 +452,8 @@ impl People {
     pub fn new(name: &str, p: &toml::Value) -> Result<People, String> {
         let life_base = param_f64(p, "life_base", 28.0);
         Ok(People { name: name.into(), steps: Steps::new(p, 5),
-            people: param_f64(p, "people", 1.6e9), life_base, life_factor: param_f64(p, "life_factor", 0.9202),
-            death_a: param_f64(p, "death_a", 1.756), death_b: param_f64(p, "death_b", 0.0), birth_k: param_f64(p, "birth_k", 0.01173),
+            people: param_f64(p, "people", 1.6e9), life_base, life_factor: param_f64(p, "life_factor", 0.9827),
+            death_a: param_f64(p, "death_a", 1.321), death_b: param_f64(p, "death_b", 0.008356), birth_k: param_f64(p, "birth_k", 0.007209),
             subsistence: param_f64(p, "subsistence", 230.0), health_change: param_f64(p, "health_change", 1940.0),
             policy_year: param_f64(p, "policy_year", 4000.0), policy_births: param_f64(p, "policy_births", 1.0),
             health: None, life_seen: life_base, income_slow: None, income_fast: None, control: None,
@@ -465,10 +465,10 @@ impl People {
             .param("dt_years", param_f64(p, "dt_years", 0.5), "yr", DT_NOTE)
             .param("people", param_f64(p, "people", 1.6e9), "people", "in the first year (World3's 1900 value)")
             .param("life_base", param_f64(p, "life_base", 28.0), "yr", "life expectancy with subsistence food, no health services and no pollution (World3)")
-            .param("life_factor", param_f64(p, "life_factor", 0.9202), "", "fitted: stands in for World3's crowding multiplier")
-            .param("death_a", param_f64(p, "death_a", 1.756), "", "fitted: deaths per person per year are (death_a − death_b·life expectancy) / life expectancy, the bracket standing in for the age structure")
-            .param("death_b", param_f64(p, "death_b", 0.0), "1/yr", "fitted (the fit put it at zero)")
-            .param("birth_k", param_f64(p, "birth_k", 0.01173), "1/yr", "fitted: births per person per year are this times the total fertility; it stands for the share of people of childbearing age over the thirty years they are")
+            .param("life_factor", param_f64(p, "life_factor", 0.9827), "", "fitted: stands in for World3's crowding multiplier")
+            .param("death_a", param_f64(p, "death_a", 1.321), "", "fitted: deaths per person per year are (death_a − death_b·life expectancy) / life expectancy, the bracket standing in for the age structure")
+            .param("death_b", param_f64(p, "death_b", 0.008356), "1/yr", "fitted")
+            .param("birth_k", param_f64(p, "birth_k", 0.007209), "1/yr", "fitted: births per person per year are this times the total fertility; it stands for the share of people of childbearing age over the thirty years they are")
             .param("subsistence", param_f64(p, "subsistence", 230.0), "kg/person/yr", "the food a person needs (World3)")
             .param("health_change", param_f64(p, "health_change", 1940.0), "yr", "the year from which health services lengthen life more per dollar (World3's two tables)")
             .param("policy_year", param_f64(p, "policy_year", 4000.0), "yr", "from this year the policy factor applies; 4000 means never")
