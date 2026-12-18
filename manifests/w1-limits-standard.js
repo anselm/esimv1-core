@@ -1,4 +1,4 @@
-// A World3 analogue, 1900 to 2100: the world as one place, in five modules that meet only on the bus.
+// A World3 analogue, 1900 to 2300 (World3 itself stops at 2100; the two centuries after are this analogue running on): the world as one place, in five modules that meet only on the bus.
 // Resources, capital, agriculture, pollution and people each publish their state twice a year and read
 // the others'. The defaults follow the standard run of World3 (constants fitted to pyworld3's output;
 // see crates/modules/src/limits.rs). Two records run beside it: that standard run, which the analogue
@@ -8,7 +8,7 @@ const dt_years = 0.5;
 
 const run = {
   name: "w1-limits-standard",
-  start: "1900-01-01", end: "2100-01-01", seed: 1, close_every: "365d",
+  start: "1900-01-01", end: "2300-01-01", seed: 1, close_every: "365d",
   notes: "One world, five stocks, half-year steps. An analogue of World3's standard run, not a forecast.",
 };
 

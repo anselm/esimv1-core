@@ -30,7 +30,7 @@ use serde::{Deserialize, Serialize};
 use serde_json::json;
 use std::collections::BTreeMap;
 
-fn interp(x: f64, xs: &[f64], ys: &[f64]) -> f64 {
+pub(crate) fn interp(x: f64, xs: &[f64], ys: &[f64]) -> f64 {
     if x <= xs[0] { return ys[0]; }
     if x >= xs[xs.len() - 1] { return ys[ys.len() - 1]; }
     for i in 1..xs.len() {
@@ -50,13 +50,13 @@ fn year_of(t: Time) -> i64 { t.to_iso()[0..4].parse().unwrap() }
 
 /// The clock every module of the family keeps: step k is at year0 + k·dt.
 #[derive(Serialize, Deserialize, Clone)]
-struct Steps { year0: i64, dt: f64, k: i64, priority: i16 }
+pub(crate) struct Steps { pub(crate) year0: i64, pub(crate) dt: f64, k: i64, priority: i16 }
 impl Steps {
-    fn new(p: &toml::Value, priority: i16) -> Steps { Steps { year0: 0, dt: param_f64(p, "dt_years", 0.5), k: 0, priority } }
-    fn start(&mut self, ctx: &mut Ctx) { self.year0 = year_of(ctx.now()); ctx.schedule_with_priority(esim_kernel::Duration::secs(0), self.priority, "tick", json!(null)); }
-    fn years(&self) -> f64 { self.year0 as f64 + self.k as f64 * self.dt }
-    fn whole_year(&self) -> bool { let t = self.years(); (t - t.round()).abs() < 1e-9 }
-    fn next(&mut self, ctx: &mut Ctx) {
+    pub(crate) fn new(p: &toml::Value, priority: i16) -> Steps { Steps { year0: 0, dt: param_f64(p, "dt_years", 0.5), k: 0, priority } }
+    pub(crate) fn start(&mut self, ctx: &mut Ctx) { self.year0 = year_of(ctx.now()); ctx.schedule_with_priority(esim_kernel::Duration::secs(0), self.priority, "tick", json!(null)); }
+    pub(crate) fn years(&self) -> f64 { self.year0 as f64 + self.k as f64 * self.dt }
+    pub(crate) fn whole_year(&self) -> bool { let t = self.years(); (t - t.round()).abs() < 1e-9 }
+    pub(crate) fn next(&mut self, ctx: &mut Ctx) {
         self.k += 1;
         let at = instant(self.years());
         ctx.schedule_with_priority(at.since(ctx.now()), self.priority, "tick", json!(null));

@@ -42,6 +42,7 @@ pub mod agents;
 pub mod losses;
 pub mod landscape;
 pub mod limits;
+pub mod regions;
 
 use esim_kernel::describe::Describe;
 use esim_kernel::Module;
@@ -125,6 +126,10 @@ pub static KINDS: &[Kind] = &[
     kind!("limits.pollution", limits::Pollution),
     kind!("limits.people", limits::People),
     kind!("obs.table", limits::Table),
+    kind!("regions.states", regions::States),
+    kind!("regions.farms", regions::Farms),
+    kind!("regions.trade", regions::Trade),
+    kind!("regions.people", regions::People),
 ];
 
 fn find(kind: &str) -> Result<&'static Kind, String> {
@@ -264,6 +269,10 @@ pub fn title_of(kind: &str) -> &'static str {
         "limits.agriculture" => "Farmland and food",
         "limits.pollution" => "Persistent pollution",
         "limits.people" => "The world's people",
+        "regions.states" => "States: industry, services",
+        "regions.farms" => "Farmland by bioregion",
+        "regions.trade" => "Food across borders",
+        "regions.people" => "People by state and place",
         "obs.table" => "A table from the record",
         _ => "",
     }
@@ -288,6 +297,10 @@ pub fn layer_of(kind: &str) -> &'static str {
         "limits.agriculture" => "plants",
         "limits.pollution" => "air",
         "limits.people" => "people",
+        "regions.states" => "built",
+        "regions.farms" => "plants",
+        "regions.trade" => "built",
+        "regions.people" => "people",
         "nitrogen.basin" => "water",
         _ => match kind.split('.').next().unwrap_or("") {
             "sun" => "sun",

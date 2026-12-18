@@ -1,0 +1,185 @@
+id,name,realm,biome,area_km2,lat,lon
+1,"Continental Antarctica",Antarctica,"Tundra",58537,-84.85,133.49
+2,"Antarctic Peninsula & Scotia Sea",Antarctica,"Tundra",21930,-65.67,-56.13
+3,"Subantarctic Indian Ocean Islands",Antarctica,"Tundra",8335,-49.5,66.9
+4,"Tristan Volcanic Islands",Afrotropics,"Temperate Grasslands, Savannas & Shrublands",94,-40.35,-9.95
+5,"South African Cape Shrublands & Mountain Forests",Afrotropics,"Mediterranean Forests, Woodlands & Scrub",180165,-32.92,21.46
+6,"Amsterdam-Saint Paul Islands",Afrotropics,"Temperate Grasslands, Savannas & Shrublands",98,-37.85,77.55
+7,"Mascarene Tropical Forest Islands",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",4984,-20.72,56.58
+8,"Seychelles & Comoros Tropical Islands",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",2673,-11.07,45.38
+9,"Madagascar Island",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",595839,-19.32,46.74
+10,"East African Coastal Forests",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",358670,-12.25,38.56
+11,"Southeast African Subtropical Grasslands",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",634159,-27.21,28.54
+12,"Greater Karoo & Kalahari Drylands",Afrotropics,"Deserts & Xeric Shrublands",1208161,-25.43,21.31
+13,"Southwest African Coastal Drylands",Afrotropics,"Deserts & Xeric Shrublands",268424,-22.33,14.76
+14,"Greater African Subequatorial Savannas & Mixed Woodlands",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",4495980,-13.25,27.25
+15,"Victoria Basin & Albertine Rift Forests",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",319988,-1.18,30.84
+16,"South Congolian Forest-Savannas & Coastal Scarp",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",944814,-5.48,19.2
+17,"Central Congolian Tropical Forests",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",637609,-0.71,20.83
+18,"North Congolian Lowland Forests",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",951973,1.75,20.1
+19,"Mandara Mountain & North Congolian Forest-Savannas",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",746412,5.59,21.47
+20,"Gulf of Guinea Coastal Forests & Mangroves",Afrotropics,"Tropical & Subtropical Moist Broadleaf Forests",377704,2.55,8.93
+21,"St. Helena & Ascension Islands",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",361,-13.27,-8.7
+22,"West African Coastal Forests & Savanna",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",1140062,8.26,-3.58
+23,"West Sudanian Savanna",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",2900591,10.7,11.38
+24,"Lake Turkana-Sudd Grasslands Bushlands & Forests",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",1567999,4.57,40.01
+25,"South Red Sea & Gulf of Aden Coastal Drylands",Afrotropics,"Deserts & Xeric Shrublands",778937,12.13,44.66
+26,"Sahel Acacia Savannas",Afrotropics,"Tropical & Subtropical Grasslands, Savannas & Shrublands",3768068,15.78,14.43
+27,"Cape Verde Islands",Afrotropics,"Tropical & Subtropical Dry Broadleaf Forests",4409,15.89,-24.02
+28,"New Zealand",Australasia,"Temperate Broadleaf & Mixed Forests",266859,-41.69,172.91
+29,"Lord Howe & Norfolk Islands",Australasia,"Tropical & Subtropical Moist Broadleaf Forests",108,-29.05,167.95
+30,"East Australian Temperate Forests & Mountain Shrublands",Australasia,"Temperate Broadleaf & Mixed Forests",566902,-34.35,148.88
+31,"East Australian Mediterranean Woodlands & Temperate Savannas",Australasia,"Temperate Grasslands, Savannas & Shrublands",765375,-31.6,144.54
+32,"South Australian Mediterranean Forests Woodlands & Scrub",Australasia,"Mediterranean Forests, Woodlands & Scrub",618507,-32.03,122.67
+33,"West Australian Dry Coastal Shrublands",Australasia,"Deserts & Xeric Shrublands",263534,-22.7,117.28
+34,"Greater Australian Interior Desert & Shrublands",Australasia,"Deserts & Xeric Shrublands",3253577,-25.91,129.96
+35,"North Australian Tropical Savannas",Australasia,"Tropical & Subtropical Grasslands, Savannas & Shrublands",1688830,-18.15,135.89
+36,"Queensland Tropical Rainforests & Savannas",Australasia,"Tropical & Subtropical Grasslands, Savannas & Shrublands",567656,-22.54,147.49
+37,"Coral Sea & New Caledonia Islands",Australasia,"Tropical & Subtropical Moist Broadleaf Forests",19510,-21.31,165.71
+38,"Vanuatu Islands",Australasia,"Tropical & Subtropical Moist Broadleaf Forests",13692,-15.98,167.66
+39,"Solomon Islands",Australasia,"Tropical & Subtropical Moist Broadleaf Forests",35316,-8.15,158.37
+40,"New Guinea & Surrounding Islands",Australasia,"Tropical & Subtropical Moist Broadleaf Forests",878443,-5.33,141.28
+41,"Sulawesi & Maluku Islands",Australasia,"Tropical & Subtropical Moist Broadleaf Forests",252308,-2.13,123.13
+42,"Southeast Indonesian Dry Forest Islands",Australasia,"Tropical & Subtropical Dry Broadleaf Forests",83107,-8.99,121.91
+43,"Subantarctic Antipodes Islands",Australasia,"Tundra",921,-51.75,166.93
+44,"Central Indian Ocean Islands",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",491,6.53,84.16
+45,"Indian Tropical Coastal Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",177030,13.47,75.67
+46,"Indian Dry Deciduous Forests",Indomalaya,"Tropical & Subtropical Dry Broadleaf Forests",562495,23.81,78.26
+47,"North Indomalayan Deserts & Scrub Forest",Indomalaya,"Deserts & Xeric Shrublands",780535,27.56,71.76
+48,"Himalayan Mixed Forests & Grasslands",Indomalaya,"Temperate Broadleaf & Mixed Forests",355868,29.75,83.65
+49,"North Indian Tropical Forests & Sundarbans",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",651403,25.84,85.77
+50,"Northern Deccan & Odisha Tropical Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",425330,20.49,82.42
+51,"Greater Deccan-Sri Lankan Forests & Drylands",Indomalaya,"Tropical & Subtropical Dry Broadleaf Forests",742861,15.69,77.82
+52,"Myanmar Coastal Rainforests & Andaman Sea Islands",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",213622,13.52,97.44
+53,"Arakan Mountains & Northern Triangle Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",241152,24.42,94.97
+54,"Irrawaddy & North Indochina Mixed Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",731399,21.31,99.11
+55,"Indochina Mixed Forests & Peatlands",Indomalaya,"Tropical & Subtropical Dry Broadleaf Forests",916960,15.12,104.09
+56,"South China Subtropical Evergreen & Monsoon Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",941949,24.96,113.15
+57,"Nansei Islands Subtropical Evergreen Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",3732,27.56,128.25
+58,"Philippines & Sulu Sea Tropical Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",297208,11.72,122.9
+59,"Borneo Tropical Forests & Sundaland Heath Forests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",756492,0.82,114.1
+60,"Javan-Bali Tropical Rainforests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",138508,-7.34,110.3
+61,"Peninsular Malaysian & Sumatran Tropical Rainforests",Indomalaya,"Tropical & Subtropical Moist Broadleaf Forests",609667,0.66,101.68
+62,"Greenland",Subarctic America,"Tundra",476750,73.36,-39.23
+63,"Canadian Tundra",Subarctic America,"Tundra",2594729,69.72,-91.61
+64,"North Alaskan Tundra",Subarctic America,"Tundra",339482,69.0,-152.37
+65,"Greater Alaska Taiga & Tundra",Subarctic America,"Tundra",1099326,63.18,-153.46
+66,"Far Northern Pacific Coast",Subarctic America,"Tundra",170409,58.78,-138.18
+67,"Greater Yukon",Subarctic America,"Boreal Forests/Taiga",708174,62.04,-131.39
+68,"Northwest Canadian Taiga Lakes & Wetlands",Subarctic America,"Boreal Forests/Taiga",631002,62.84,-121.08
+69,"Mid-Canada Boreal Plains & Foothill Forests",Subarctic America,"Boreal Forests/Taiga",688792,54.93,-110.04
+70,"Canadian Shield & Coastal Taiga-Forests",Subarctic America,"Boreal Forests/Taiga",3252274,55.86,-83.15
+71,"Northeastern American Mixed Forests",Northern America,"Temperate Broadleaf & Mixed Forests",443169,44.88,-69.52
+72,"Northern Great Lakes Forests",Northern America,"Temperate Broadleaf & Mixed Forests",875092,46.55,-83.99
+73,"Northern Prairie & Aspen Forests",Northern America,"Temperate Grasslands, Savannas & Shrublands",1128765,48.21,-104.25
+74,"Greater Rockies & Mountain Forests",Northern America,"Temperate Conifer Forests",700009,49.47,-116.13
+75,"Northwest Intermountain Conifer Forests",Northern America,"Temperate Conifer Forests",157901,51.95,-122.95
+76,"Pacific Northwest Coastal Forests",Northern America,"Temperate Conifer Forests",296015,48.48,-125.17
+77,"Cascades Mountain Forests & Valleys",Northern America,"Temperate Conifer Forests",162864,44.71,-121.61
+78,"Columbia Plateau & Blue Mountains",Northern America,"Temperate Grasslands, Savannas & Shrublands",154712,45.81,-118.88
+79,"Great Basin & Columbia Steppe",Northern America,"Deserts & Xeric Shrublands",503024,40.72,-116.04
+80,"Colorado Plateau & Mountain Forests",Northern America,"Deserts & Xeric Shrublands",719319,38.14,-108.87
+81,"Southern Prairie Mixed Grasslands",Northern America,"Temperate Grasslands, Savannas & Shrublands",987712,36.54,-100.83
+82,"Midwestern Tallgrass Prairie & Forest Transition",Northern America,"Temperate Grasslands, Savannas & Shrublands",598916,40.67,-92.41
+83,"Ozarks Mixed Forests",Northern America,"Temperate Broadleaf & Mixed Forests",175727,36.34,-93.05
+84,"Interior Plateau & Southern Great Lakes Forests",Northern America,"Temperate Broadleaf & Mixed Forests",351844,39.9,-84.7
+85,"Appalachia & Allegheny Interior Forests",Northern America,"Temperate Broadleaf & Mixed Forests",584911,37.58,-81.11
+86,"Southeast Savannas & Riparian Forests",Northern America,"Temperate Grasslands, Savannas & Shrublands",732887,32.92,-84.83
+88,"Western Gulf Coastal Grasslands",Northern America,"Tropical & Subtropical Grasslands, Savannas & Shrublands",89745,28.17,-96.23
+89,"Southern Mixed Forests & Blackland Prairies",Northern America,"Temperate Conifer Forests",252870,31.84,-94.98
+90,"Sierra Madre Forests & Mexican Drylands",Northern America,"Deserts & Xeric Shrublands",1165688,27.36,-104.11
+91,"Baja California & Southern Deserts",Northern America,"Deserts & Xeric Shrublands",456655,31.98,-113.79
+92,"Greater California",Northern America,"Mediterranean Forests, Woodlands & Scrub",229138,36.54,-119.77
+93,"Chilean Mixed Forests",Southern America,"Temperate Broadleaf & Mixed Forests",413336,-45.0,-72.22
+94,"Patagonia Steppe & Low Mountains",Southern America,"Temperate Grasslands, Savannas & Shrublands",929040,-42.61,-68.36
+95,"Rio de la Plata Grasslands",Southern America,"Temperate Grasslands, Savannas & Shrublands",1117363,-33.6,-59.31
+96,"Chaco Grasslands",Southern America,"Tropical & Subtropical Grasslands, Savannas & Shrublands",1082770,-25.35,-61.57
+97,"Andean Mountain Grasslands",Southern America,"Montane Grasslands & Shrublands",828333,-22.47,-68.82
+98,"Chilean Matorral Shrublands & Savanna",Southern America,"Mediterranean Forests, Woodlands & Scrub",149047,-31.25,-70.96
+99,"Juan Fernandez & Desventuradas Islands",Southern America,"Temperate Broadleaf & Mixed Forests",309,-33.69,-79.52
+100,"South American Coastal Deserts",Southern America,"Deserts & Xeric Shrublands",291875,-16.54,-73.23
+101,"Galapagos Islands",Southern America,"Deserts & Xeric Shrublands",7683,-0.53,-90.95
+102,"Ecuadorean Dry Coastal Forests & Flooded Grasslands",Southern America,"Tropical & Subtropical Dry Broadleaf Forests",107240,-2.49,-79.92
+103,"Andean Mountain Forests & Valleys",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",929005,-5.62,-73.19
+104,"Pantanal Flooded Grasslands & Dry Forests",Southern America,"Tropical & Subtropical Dry Broadleaf Forests",403430,-16.94,-59.11
+105,"Cerrado Savannas",Southern America,"Tropical & Subtropical Grasslands, Savannas & Shrublands",1927980,-14.99,-49.7
+106,"Brazilian Atlantic Moist Forests",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",1224106,-21.99,-47.46
+107,"Brazilian Atlantic Dry Forests",Southern America,"Tropical & Subtropical Dry Broadleaf Forests",998821,-8.43,-40.8
+108,"Amazon River Estuary",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",312299,-2.14,-48.04
+109,"Southern Amazonian Forests",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",1739260,-8.12,-56.09
+110,"Western Amazonian Forests & Plains",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",1106796,-9.49,-70.66
+111,"Central Amazonian Forests",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",1267601,-3.37,-69.21
+112,"Northern Amazonian Forests",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",1051553,0.11,-61.9
+113,"Guianan Forests & Savanna",Southern America,"Tropical & Subtropical Moist Broadleaf Forests",1076138,4.38,-59.81
+114,"Llanos & Dry Forests",Southern America,"Tropical & Subtropical Grasslands, Savannas & Shrublands",446498,6.76,-68.61
+115,"Venezuelan Coast",Southern America,"Deserts & Xeric Shrublands",247221,10.18,-69.89
+116,"Central American Isthmian & Colombian Coastal Forests",Central America,"Tropical & Subtropical Moist Broadleaf Forests",272580,8.04,-78.72
+117,"Central American Mixed Forests",Central America,"Tropical & Subtropical Moist Broadleaf Forests",363672,14.34,-87.74
+118,"Caribbean Islands",Central America,"Tropical & Subtropical Moist Broadleaf Forests",252001,20.99,-75.63
+119,"Yucatan & Veracruz Mixed Forests",Central America,"Tropical & Subtropical Moist Broadleaf Forests",390292,19.11,-92.34
+120,"Mexican Dry & Coniferous Forests",Central America,"Tropical & Subtropical Dry Broadleaf Forests",444736,19.8,-101.4
+121,"Mexican Subtropical Islands",Central America,"Tropical & Subtropical Dry Broadleaf Forests",235,18.56,-112.85
+122,"Salas y Gomez & Easter Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",110,-27.15,-109.35
+123,"Marquesas Tropical Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",1100,-9.54,-139.46
+124,"Southeast Polynesian Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",3293,-18.26,-149.07
+125,"Central Polynesian Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",619,1.89,-157.67
+126,"Samoa & West Polynesian Tropical Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",3133,-13.4,-172.01
+127,"Fiji & Tongan Tropical Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",19366,-17.6,179.09
+128,"East Micronesian Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",863,4.25,170.73
+129,"Palau & Caroline Tropical Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",1229,7.58,146.13
+130,"Guam & Marianas Dry Tropical Islands",Oceania,"Tropical & Subtropical Dry Broadleaf Forests",1438,14.75,145.27
+131,"Ogasawara Subtropical Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",111,26.65,142.15
+132,"Hawaii Tropical Islands",Oceania,"Tropical & Subtropical Moist Broadleaf Forests",16623,20.26,-156.33
+133,"Russian Arctic Desert Islands",Subarctic Eurasia,"Tundra",161666,79.68,51.72
+134,"Iceland",Subarctic Eurasia,"Boreal Forests/Taiga",91383,65.06,-18.71
+135,"Scandinavian Birch & Coastal Conifer Forests",Subarctic Eurasia,"Tundra",263315,65.19,13.37
+136,"Greater Eurasian Tundra",Subarctic Eurasia,"Tundra",1978962,72.84,91.45
+137,"East Eurasian Coastal Tundra",Subarctic Eurasia,"Tundra",781888,65.2,172.45
+138,"Sea of Okhotsk Coastal Taiga Meadows & Tundra",Subarctic Eurasia,"Boreal Forests/Taiga",753987,53.77,144.96
+139,"Siberian Boreal Forests & Mountain Tundra",Subarctic Eurasia,"Boreal Forests/Taiga",7687200,63.88,111.25
+140,"Ural Mountains & West Eurasian Taiga Forests",Subarctic Eurasia,"Boreal Forests/Taiga",2335162,63.0,38.65
+141,"Great Britain Ireland & Faroe Islands",Western Eurasia,"Temperate Broadleaf & Mixed Forests",317512,53.89,-3.99
+142,"West European Coastal Mixed Forests",Western Eurasia,"Temperate Broadleaf & Mixed Forests",623867,49.4,3.26
+143,"Baltic Sea & Sarmatic Mixed Forests",Western Eurasia,"Temperate Broadleaf & Mixed Forests",848609,57.15,32.12
+144,"European Interior Mixed Forests",Western Eurasia,"Temperate Broadleaf & Mixed Forests",1953906,52.04,26.07
+145,"Alps & Po Basin Mixed Forests",Western Eurasia,"Temperate Conifer Forests",192401,46.18,10.6
+146,"Carpathian Mountain & Plains Mixed Forests",Western Eurasia,"Temperate Broadleaf & Mixed Forests",432816,47.12,20.68
+147,"Dinaric Mountains & Balkan Mixed Forests",Western Eurasia,"Temperate Broadleaf & Mixed Forests",314410,43.15,22.7
+148,"Pontic Steppe Grasslands",Western Eurasia,"Temperate Grasslands, Savannas & Shrublands",996113,48.6,42.27
+149,"Black Sea Caucasus-Anatolian Mixed Forests & Steppe",Western Eurasia,"Temperate Broadleaf & Mixed Forests",585827,40.66,38.17
+150,"Aegean Sea & East Mediterranean Mixed Forests",Western Eurasia,"Mediterranean Forests, Woodlands & Scrub",495615,37.78,30.45
+151,"Adriatic Sea & Central Mediterranean Mixed Forests",Western Eurasia,"Mediterranean Forests, Woodlands & Scrub",261552,41.57,13.7
+152,"Balearic Sea & West Mediterranean Mixed Forests",Western Eurasia,"Mediterranean Forests, Woodlands & Scrub",557692,40.28,-3.12
+153,"Azores Forest Islands",Western Eurasia,"Temperate Broadleaf & Mixed Forests",2916,38.34,-27.22
+154,"Madeira Evergreen Island",Southern Eurasia,"Temperate Broadleaf & Mixed Forests",938,32.77,-16.89
+155,"South Mediterranean Mixed Woodlands & Forests",Southern Eurasia,"Mediterranean Forests, Woodlands & Scrub",782399,33.88,0.91
+156,"Northern Sahara Deserts Savannas & Marshes",Southern Eurasia,"Deserts & Xeric Shrublands",4044249,28.03,12.86
+157,"Southern Sahara Deserts & Mountain Woodlands",Southern Eurasia,"Deserts & Xeric Shrublands",3298957,22.03,8.45
+158,"Red Sea Arabian Deserts & Salt Marshes",Southern Eurasia,"Deserts & Xeric Shrublands",3328686,25.09,45.58
+159,"Zagros Mountain Forests & East Anatolian Steppe",Central Eurasia,"Temperate Broadleaf & Mixed Forests",567189,34.83,47.99
+160,"South Caspian Coastal & Mountain Mixed Forests",Central Eurasia,"Temperate Conifer Forests",117941,37.11,52.01
+161,"Persian Deserts & Mountain Woodlands",Central Eurasia,"Deserts & Xeric Shrublands",1339407,31.1,58.11
+162,"Afghan-Balochistan Drylands Mountain Meadows & Conifer Forests",Central Eurasia,"Deserts & Xeric Shrublands",779995,33.03,66.86
+163,"Tian Shan-Pamir Grasslands Mountain Steppe & Conifer Forests",Central Eurasia,"Temperate Grasslands, Savannas & Shrublands",733342,42.09,75.71
+164,"Central Asian Deserts & Riparian Woodlands",Central Eurasia,"Deserts & Xeric Shrublands",2001175,44.88,64.17
+165,"Caspian Sea Coastal Deserts & Kopet Dagh Mountain Woodlands",Central Eurasia,"Deserts & Xeric Shrublands",416936,43.71,51.25
+166,"Kazakh Forest Steppe & Grasslands",Central Eurasia,"Temperate Grasslands, Savannas & Shrublands",1299295,52.68,70.74
+167,"Siberian Hemiboreal Forests & Steppe",Central Eurasia,"Temperate Broadleaf & Mixed Forests",224422,56.34,77.12
+168,"Sayan Mountain Conifer Forests Alpine Meadows & Steppe",Central Eurasia,"Temperate Conifer Forests",634571,53.06,94.47
+169,"Altai Mountains & Ermin Valley",Central Eurasia,"Temperate Grasslands, Savannas & Shrublands",381766,48.09,86.92
+170,"Junggar Semi-Desert & Ermin Valley Steppe",Eastern Eurasia,"Deserts & Xeric Shrublands",979168,42.94,97.82
+171,"Taklimakan Desert & Lowland Deciduous Forests",Eastern Eurasia,"Deserts & Xeric Shrublands",798100,40.09,85.06
+172,"Greater Tibetan Plateau Alpine Meadows & Shrublands",Eastern Eurasia,"Montane Grasslands & Shrublands",2025213,34.46,91.96
+173,"Himalayan-Pamir Alpine Shrub & Meadows",Eastern Eurasia,"Montane Grasslands & Shrublands",634304,33.16,81.47
+174,"Ordos Plateau Steppe & Mountain Conifer Forests",Eastern Eurasia,"Montane Grasslands & Shrublands",240955,38.16,107.88
+175,"Greater Gobi Desert",Eastern Eurasia,"Deserts & Xeric Shrublands",578971,45.76,102.98
+176,"Mongolian Grasslands Alpine Meadows & Forest Steppe",Eastern Eurasia,"Temperate Grasslands, Savannas & Shrublands",1389000,47.2,112.71
+177,"Dzhagdy Mountain Conifer Forests",Eastern Eurasia,"Temperate Conifer Forests",248752,51.9,123.9
+178,"Manchuria-Ussuri Mixed Forests & Meadow Steppes",Eastern Eurasia,"Temperate Broadleaf & Mixed Forests",1188040,45.72,128.69
+179,"Japan Forest Islands",Eastern Eurasia,"Temperate Broadleaf & Mixed Forests",378561,37.81,137.92
+180,"Korean Peninsula Mixed Forests",Eastern Eurasia,"Temperate Broadleaf & Mixed Forests",119477,36.88,127.5
+181,"Loess Plateau & Huang He Plain Mixed Forests",Eastern Eurasia,"Temperate Broadleaf & Mixed Forests",806926,36.93,114.83
+182,"Chang Jiang Plain Evergreen Forests",Eastern Eurasia,"Temperate Broadleaf & Mixed Forests",443449,30.72,116.41
+183,"Sichuan Basin & Central Mountain Forests",Eastern Eurasia,"Temperate Broadleaf & Mixed Forests",390220,31.92,107.71
+184,"Guizhou & Yunnan Subtropical Forest Plateaus",Eastern Eurasia,"Tropical & Subtropical Moist Broadleaf Forests",511210,26.89,105.59
+185,"Hengduan Mountain Conifer Forests",Eastern Eurasia,"Temperate Conifer Forests",263507,29.6,100.28

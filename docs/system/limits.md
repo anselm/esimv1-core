@@ -3,7 +3,7 @@
 <!-- author: Claude -->
 <!-- ordered-by: Anselm -->
 <!-- written: 2026-11-01 -->
-<!-- revised: 2026-11-26 -->
+<!-- revised: 2026-12-18 -->
 <!-- revision: 1 -->
 # Limits today
 
@@ -329,6 +329,20 @@ of 14 November 2026; the [project page](/anselm/portland-cascadia) gives the fig
   River bridges and Interstate 5 to the north, debris on the roads, sewage, telephones and data,
   food, the airport, the port, shelters, people leaving the city, and hospital beds, staff and
   supplies.
+
+## The world models
+
+Two families written on 17 and 18 December 2026 (`limits.rs`, `regions.rs`).
+
+- **The limits family** is an imitation of World3 with one stock of people. Its tables are recalled and unchecked.
+  It follows World3's standard run to about 6 percent and is behind the record: 6.4 billion people in 2023 against
+  8.1 counted, a life of 58 years against 73. World3 stops at 2100; the runs go on to 2300 with nothing new in them.
+- **The regions family** applies the same forms to 206 states with farmland kept by bioregion. It was fitted to the
+  record to 2020 and no hold-out remains. It has 6.4 billion people in 2020 against 7.9, and years of life 6 years
+  off for the average person state by state. Its pollution was fitted to nearly nothing, so its futures are decided
+  by the resource stock, which the record does not settle.
+- Neither has climate, money, migration, ages, or a government that can fail. Only food is traded. Where cropland
+  lies inside a state is a proxy. Decline in both is smooth.
 
 ## The system
 

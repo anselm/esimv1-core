@@ -1,0 +1,13 @@
+{
+ "income_exp": 1.434,
+ "catch_up": 0.003226,
+ "health_spread": 0.2584,
+ "life_factor": 0.9866,
+ "death_a": 1.621,
+ "birth_k": 0.007918,
+ "yield_a": 0.4966,
+ "from_industry": 0.0002,
+ "life_ind": 16.45,
+ "from_farming": 5e-06,
+ "nr0": 2000000000000.0
+}
