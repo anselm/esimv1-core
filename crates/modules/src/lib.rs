@@ -41,6 +41,7 @@ pub mod hospitals;
 pub mod agents;
 pub mod losses;
 pub mod landscape;
+pub mod limits;
 
 use esim_kernel::describe::Describe;
 use esim_kernel::Module;
@@ -118,6 +119,12 @@ pub static KINDS: &[Kind] = &[
     kind!("ground.cover", landscape::Cover),
     kind!("roads.major", landscape::Roads),
     kind!("built.footprints", landscape::Footprints),
+    kind!("limits.resources", limits::Resources),
+    kind!("limits.capital", limits::Capital),
+    kind!("limits.agriculture", limits::Agriculture),
+    kind!("limits.pollution", limits::Pollution),
+    kind!("limits.people", limits::People),
+    kind!("obs.table", limits::Table),
 ];
 
 fn find(kind: &str) -> Result<&'static Kind, String> {
@@ -252,6 +259,12 @@ pub fn title_of(kind: &str) -> &'static str {
         "ground.cover" => "What covers the ground",
         "roads.major" => "Major roads",
         "built.footprints" => "Buildings",
+        "limits.resources" => "Resources left in the ground",
+        "limits.capital" => "Industry and services",
+        "limits.agriculture" => "Farmland and food",
+        "limits.pollution" => "Persistent pollution",
+        "limits.people" => "The world's people",
+        "obs.table" => "A table from the record",
         _ => "",
     }
 }
@@ -270,6 +283,11 @@ pub fn layer_of(kind: &str) -> &'static str {
         "portland.lifelines" | "fuel.depot" => "flows",
         "health.hospitals" => "built",
         "agents.farms" => "people",
+        "limits.resources" => "ground",
+        "limits.capital" => "built",
+        "limits.agriculture" => "plants",
+        "limits.pollution" => "air",
+        "limits.people" => "people",
         "nitrogen.basin" => "water",
         _ => match kind.split('.').next().unwrap_or("") {
             "sun" => "sun",
