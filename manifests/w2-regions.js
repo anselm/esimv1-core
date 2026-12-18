@@ -16,6 +16,9 @@ const run = {
 };
 
 const resources = { kind: "limits.resources", params: { dt_years, initial: 1e13 } };
+// the living systems of each bioregion, and the collected cases of what people did to them: every case's start,
+// duration and size is a guess (data/events/human-impacts.toml); soil and water reach the harvest
+const nature = { kind: "regions.nature", params: { dt_years, folder } };
 const states = { kind: "regions.states", params: { dt_years, folder } };
 const farms = { kind: "regions.farms", params: { dt_years, folder } };
 const trade = { kind: "regions.trade", params: { folder } };
@@ -31,4 +34,4 @@ const record = {
 
 const audit = { scores: [["regions.people", "record.people"], ["regions.life_expectancy", "record.life_expectancy"]] };
 
-export { run, resources, states, farms, trade, pollution, people, record, audit };
+export { run, resources, nature, states, farms, trade, pollution, people, record, audit };

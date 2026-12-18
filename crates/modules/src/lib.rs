@@ -43,6 +43,7 @@ pub mod losses;
 pub mod landscape;
 pub mod limits;
 pub mod regions;
+pub mod nature;
 
 use esim_kernel::describe::Describe;
 use esim_kernel::Module;
@@ -129,6 +130,7 @@ pub static KINDS: &[Kind] = &[
     kind!("regions.states", regions::States),
     kind!("regions.farms", regions::Farms),
     kind!("regions.trade", regions::Trade),
+    kind!("regions.nature", nature::Nature),
     kind!("regions.people", regions::People),
 ];
 
@@ -272,6 +274,7 @@ pub fn title_of(kind: &str) -> &'static str {
         "regions.states" => "States: industry, services",
         "regions.farms" => "Farmland by bioregion",
         "regions.trade" => "Food across borders",
+        "regions.nature" => "The land's living systems",
         "regions.people" => "People by state and place",
         "obs.table" => "A table from the record",
         _ => "",
@@ -300,6 +303,7 @@ pub fn layer_of(kind: &str) -> &'static str {
         "regions.states" => "built",
         "regions.farms" => "plants",
         "regions.trade" => "built",
+        "regions.nature" => "plants",
         "regions.people" => "people",
         "nitrogen.basin" => "water",
         _ => match kind.split('.').next().unwrap_or("") {

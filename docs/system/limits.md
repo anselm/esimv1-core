@@ -341,6 +341,10 @@ Two families written on 17 and 18 December 2026 (`limits.rs`, `regions.rs`).
   record to 2020 and no hold-out remains. It has 6.4 billion people in 2020 against 7.9, and years of life 6 years
   off for the average person state by state. Its pollution was fitted to nearly nothing, so its futures are decided
   by the resource stock, which the record does not settle.
+- `regions.nature` (18 December) keeps six living stocks per bioregion and plays 58 recalled cases on them. Every
+  case's start, duration and size is a guess. A bioregion with no case is undamaged, because there is no general
+  rule for water, forest or fish. Only soil and water reach people, through the harvest. Thirteen cases driven by
+  warming are not played.
 - Neither has climate, money, migration, ages, or a government that can fail. Only food is traded. Where cropland
   lies inside a state is a proxy. Decline in both is smooth.
 

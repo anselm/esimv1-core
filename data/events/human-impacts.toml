@@ -3,18 +3,32 @@
 # Written 2026-12-16 by Claude (Fable 5.2) from memory alone, on Anselm's word that a language model's memory can
 # stand in for aggregation until real aggregation is done. EVERY ROW IS RECALLED AND UNCHECKED: no source was opened
 # for any of them. Places are approximate points (lat, lon) for a mark on a map, not outlines. Dates and names are as
-# remembered. A `note` marks a causal claim known to be disputed. No module reads this file yet.
+# remembered. A `note` marks a causal claim known to be disputed. Read by the hub's /world page and, since 2026-12-18, by `regions.nature`.
 #
 # chain   the steps outward from the action, in order, as a reader would tell them
 # shared  the wider things the card touches, through which cards would couple (never card to card)
 # lever   the choice a player could make differently
 # bottom  what it would move on a region's bottom line
+#
+# Added 2026-12-18 so that `regions.nature` can play the cases inside the model of states and bioregions. THESE FOUR
+# ARE GUESSES made from memory in one sitting, not measurements:
+# mechanism    the stock of the bioregion the case draws on: soil, water (rivers, lakes, aquifers), forest, sea (fisheries,
+#              reefs, coasts and fresh waters' life), wildlife, clean (freedom from local poisoning). Three values are
+#              not played: climate (the case is driven by warming, which that model lacks), policy, elsewhere.
+# from, years  when the pressure begins and how long it takes to run its course if nobody stops it
+# loss         the share of its whole bioregion's stock that is gone when it has run its course (the case usually covers
+#              only part of the bioregion, so this is smaller than the local damage); negative for a case that mends
+# worn_before  the stock's level at the start of the run where the case mends something worn earlier
 
 standing = "recalled"
 
 # ---------------------------------------------------------------- North America
 [[card]]
 id = "plains-dust-bowl"
+mechanism = "soil"
+from = 1915
+years = 22
+loss = 0.3
 title = "Ploughing the southern Plains"
 region = "North America"
 where = "Oklahoma and Texas panhandles, Kansas, 1930s"
@@ -28,6 +42,10 @@ bottom = ["soil", "livelihoods", "displaced people"]
 
 [[card]]
 id = "ogallala-aquifer"
+mechanism = "water"
+from = 1950
+years = 120
+loss = 0.55
 title = "Pumping the High Plains aquifer"
 region = "North America"
 where = "Nebraska to Texas"
@@ -41,6 +59,10 @@ bottom = ["water", "livelihoods"]
 
 [[card]]
 id = "colorado-river"
+mechanism = "water"
+from = 1935
+years = 90
+loss = 0.6
 title = "A river promised twice over"
 region = "North America"
 where = "Colorado River basin, United States and Mexico"
@@ -54,6 +76,10 @@ bottom = ["water", "electricity", "wetland life"]
 
 [[card]]
 id = "gulf-dead-zone"
+mechanism = "sea"
+from = 1950
+years = 60
+loss = 0.35
 title = "Corn Belt fertiliser in the Gulf of Mexico"
 region = "North America"
 where = "Mississippi basin and the Louisiana shelf"
@@ -67,6 +93,10 @@ bottom = ["marine life", "livelihoods"]
 
 [[card]]
 id = "grand-banks-cod"
+mechanism = "sea"
+from = 1955
+years = 37
+loss = 0.8
 title = "The northern cod"
 region = "North America"
 where = "Grand Banks, Newfoundland"
@@ -80,6 +110,10 @@ bottom = ["marine life", "livelihoods"]
 
 [[card]]
 id = "western-fire-deficit"
+mechanism = "forest"
+from = 1910
+years = 140
+loss = 0.3
 title = "A century of putting fires out"
 region = "North America"
 where = "California and the western United States"
@@ -93,6 +127,10 @@ bottom = ["deaths", "homes", "forest"]
 
 [[card]]
 id = "sea-otters-kelp"
+mechanism = "sea"
+from = 1800
+years = 110
+loss = 0.3
 title = "Otters, urchins and kelp"
 region = "North America"
 where = "Aleutians to California"
@@ -106,6 +144,7 @@ bottom = ["marine life", "coast"]
 
 [[card]]
 id = "pacific-oyster-acid"
+mechanism = "climate"
 title = "Oyster larvae and corrosive water"
 region = "North America"
 where = "Oregon and Washington hatcheries"
@@ -120,6 +159,10 @@ bottom = ["marine life", "livelihoods"]
 # ---------------------------------------------------------------- Central America and the Caribbean
 [[card]]
 id = "caribbean-reefs"
+mechanism = "sea"
+from = 1960
+years = 70
+loss = 0.7
 title = "Reefs without grazers"
 region = "Central America and Caribbean"
 where = "Jamaica and the wider Caribbean"
@@ -133,6 +176,10 @@ bottom = ["marine life", "livelihoods", "coast"]
 
 [[card]]
 id = "haiti-charcoal"
+mechanism = "forest"
+from = 1920
+years = 90
+loss = 0.85
 title = "Hillsides for charcoal"
 region = "Central America and Caribbean"
 where = "Haiti"
@@ -146,6 +193,7 @@ bottom = ["deaths", "soil", "livelihoods"]
 
 [[card]]
 id = "dry-corridor"
+mechanism = "climate"
 title = "The Dry Corridor"
 region = "Central America and Caribbean"
 where = "Guatemala, Honduras, El Salvador, Nicaragua"
@@ -159,6 +207,10 @@ bottom = ["hunger", "displaced people"]
 
 [[card]]
 id = "panama-canal-drought"
+mechanism = "water"
+from = 1990
+years = 60
+loss = 0.3
 title = "A canal that runs on rain"
 region = "Central America and Caribbean"
 where = "Gatun Lake, Panama"
@@ -172,6 +224,10 @@ bottom = ["trade", "water"]
 
 [[card]]
 id = "sargassum-belt"
+mechanism = "sea"
+from = 2011
+years = 30
+loss = 0.15
 title = "The sargassum belt"
 region = "Central America and Caribbean"
 where = "Tropical Atlantic to the Caribbean coasts"
@@ -187,6 +243,10 @@ note = "The cause is not settled; the nutrient explanation is one of several."
 # ---------------------------------------------------------------- South America
 [[card]]
 id = "peru-anchoveta"
+mechanism = "sea"
+from = 1955
+years = 18
+loss = 0.6
 title = "The anchoveta and the warm years"
 region = "South America"
 where = "Humboldt Current off Peru"
@@ -201,6 +261,10 @@ note = "The 1972 collapse followed heavy fishing into an El Niño."
 
 [[card]]
 id = "amazon-flying-rivers"
+mechanism = "forest"
+from = 1970
+years = 90
+loss = 0.45
 title = "Amazon forest and the rain to the south"
 region = "South America"
 where = "Brazilian Amazon, and south-central Brazil downwind"
@@ -214,6 +278,7 @@ bottom = ["forest", "rain", "electricity", "food price", "carbon"]
 
 [[card]]
 id = "andes-glaciers"
+mechanism = "climate"
 title = "Tropical glaciers"
 region = "South America"
 where = "Peru and Bolivia"
@@ -227,6 +292,10 @@ bottom = ["water", "electricity"]
 
 [[card]]
 id = "ecuador-shrimp-mangroves"
+mechanism = "sea"
+from = 1970
+years = 35
+loss = 0.3
 title = "Shrimp ponds where the mangroves were"
 region = "South America"
 where = "Gulf of Guayaquil, Ecuador"
@@ -240,6 +309,10 @@ bottom = ["marine life", "livelihoods", "coast", "carbon"]
 
 [[card]]
 id = "cerrado-soy"
+mechanism = "forest"
+from = 1975
+years = 60
+loss = 0.65
 title = "The savanna behind the soy"
 region = "South America"
 where = "Cerrado, central Brazil"
@@ -253,6 +326,10 @@ bottom = ["wildlife", "water", "carbon"]
 
 [[card]]
 id = "chile-salmon"
+mechanism = "sea"
+from = 1985
+years = 45
+loss = 0.25
 title = "Salmon farms in the fjords"
 region = "South America"
 where = "Chiloé and Patagonia, Chile"
@@ -267,6 +344,10 @@ note = "Whether the dumping worsened the red tide is disputed."
 
 [[card]]
 id = "amazon-gold-mercury"
+mechanism = "clean"
+from = 1985
+years = 60
+loss = 0.3
 title = "Wildcat gold"
 region = "South America"
 where = "Yanomami territory and the Madre de Dios, Amazon"
@@ -280,6 +361,10 @@ bottom = ["deaths", "river life", "forest"]
 
 [[card]]
 id = "atacama-lithium"
+mechanism = "water"
+from = 1985
+years = 70
+loss = 0.4
 title = "Brine under the salt flats"
 region = "South America"
 where = "Salar de Atacama, Chile"
@@ -295,6 +380,10 @@ note = "How far pumping, as against drought, explains the lagoons is disputed."
 # ---------------------------------------------------------------- Europe
 [[card]]
 id = "baltic-dead-zones"
+mechanism = "sea"
+from = 1950
+years = 50
+loss = 0.45
 title = "The Baltic's dead bottom"
 region = "Europe"
 where = "Baltic Sea"
@@ -308,6 +397,10 @@ bottom = ["marine life", "livelihoods"]
 
 [[card]]
 id = "iberia-fire-plantations"
+mechanism = "forest"
+from = 1965
+years = 70
+loss = 0.3
 title = "Abandoned land and eucalyptus"
 region = "Europe"
 where = "Central Portugal"
@@ -321,6 +414,7 @@ bottom = ["deaths", "forest", "livelihoods"]
 
 [[card]]
 id = "rhine-low-water"
+mechanism = "climate"
 title = "A river too low to load"
 region = "Europe"
 where = "Rhine at Kaub, Germany"
@@ -334,6 +428,10 @@ bottom = ["trade", "electricity"]
 
 [[card]]
 id = "europe-insects"
+mechanism = "wildlife"
+from = 1950
+years = 80
+loss = 0.6
 title = "Fewer insects"
 region = "Europe"
 where = "Farmland of north-west Europe"
@@ -347,6 +445,10 @@ bottom = ["wildlife"]
 
 [[card]]
 id = "dutch-nitrogen"
+mechanism = "clean"
+from = 1960
+years = 60
+loss = 0.45
 title = "The nitrogen ruling"
 region = "Europe"
 where = "The Netherlands"
@@ -360,6 +462,10 @@ bottom = ["wildlife", "livelihoods"]
 
 [[card]]
 id = "mar-menor"
+mechanism = "sea"
+from = 1980
+years = 40
+loss = 0.2
 title = "A lagoon turned to soup"
 region = "Europe"
 where = "Mar Menor, Murcia, Spain"
@@ -374,6 +480,10 @@ bottom = ["marine life", "livelihoods"]
 # ---------------------------------------------------------------- Russia and Central Asia
 [[card]]
 id = "aral-sea"
+mechanism = "water"
+from = 1960
+years = 45
+loss = 0.6
 title = "The Aral Sea"
 region = "Russia and Central Asia"
 where = "Kazakhstan and Uzbekistan"
@@ -387,6 +497,7 @@ bottom = ["marine life", "livelihoods", "health"]
 
 [[card]]
 id = "permafrost-thaw"
+mechanism = "climate"
 title = "Ground that was frozen"
 region = "Russia and Central Asia"
 where = "Siberia"
@@ -400,6 +511,7 @@ bottom = ["carbon", "infrastructure", "river life"]
 
 [[card]]
 id = "siberian-fires"
+mechanism = "climate"
 title = "Fires in the taiga"
 region = "Russia and Central Asia"
 where = "Sakha (Yakutia)"
@@ -413,6 +525,10 @@ bottom = ["forest", "carbon", "health"]
 
 [[card]]
 id = "virgin-lands"
+mechanism = "soil"
+from = 1954
+years = 12
+loss = 0.25
 title = "The Virgin Lands"
 region = "Russia and Central Asia"
 where = "Northern Kazakhstan steppe"
@@ -426,6 +542,7 @@ bottom = ["soil", "wildlife"]
 
 [[card]]
 id = "caspian-falling"
+mechanism = "climate"
 title = "A falling inland sea"
 region = "Russia and Central Asia"
 where = "Northern Caspian"
@@ -440,6 +557,10 @@ bottom = ["wildlife", "trade"]
 # ---------------------------------------------------------------- Middle East and North Africa
 [[card]]
 id = "syria-drought"
+mechanism = "water"
+from = 1975
+years = 40
+loss = 0.5
 title = "Drought, wells and the cities"
 region = "Middle East and North Africa"
 where = "North-east Syria"
@@ -454,6 +575,10 @@ note = "How much the drought contributed to the uprising is disputed."
 
 [[card]]
 id = "mesopotamian-marshes"
+mechanism = "water"
+from = 1985
+years = 15
+loss = 0.5
 title = "The marshes and the salt"
 region = "Middle East and North Africa"
 where = "Southern Iraq"
@@ -467,6 +592,10 @@ bottom = ["wildlife", "water", "health"]
 
 [[card]]
 id = "nile-delta"
+mechanism = "soil"
+from = 1965
+years = 120
+loss = 0.35
 title = "A delta without its silt"
 region = "Middle East and North Africa"
 where = "Nile delta, Egypt"
@@ -480,6 +609,10 @@ bottom = ["coast", "food", "marine life"]
 
 [[card]]
 id = "saudi-wheat"
+mechanism = "water"
+from = 1980
+years = 36
+loss = 0.6
 title = "Wheat from fossil water"
 region = "Middle East and North Africa"
 where = "Central Saudi Arabia"
@@ -493,6 +626,10 @@ bottom = ["water"]
 
 [[card]]
 id = "dead-sea"
+mechanism = "water"
+from = 1960
+years = 100
+loss = 0.5
 title = "The Dead Sea falling"
 region = "Middle East and North Africa"
 where = "Jordan, Israel, Palestine"
@@ -506,6 +643,10 @@ bottom = ["water", "livelihoods"]
 
 [[card]]
 id = "lake-urmia"
+mechanism = "water"
+from = 1975
+years = 45
+loss = 0.55
 title = "Lake Urmia"
 region = "Middle East and North Africa"
 where = "North-west Iran"
@@ -520,6 +661,10 @@ bottom = ["wildlife", "health", "water"]
 # ---------------------------------------------------------------- Sub-Saharan Africa
 [[card]]
 id = "lake-chad"
+mechanism = "water"
+from = 1965
+years = 25
+loss = 0.45
 title = "Lake Chad"
 region = "Sub-Saharan Africa"
 where = "Chad, Niger, Nigeria, Cameroon"
@@ -534,6 +679,10 @@ note = "The lake has partly recovered; the link to conflict is disputed."
 
 [[card]]
 id = "lake-victoria-perch"
+mechanism = "sea"
+from = 1955
+years = 35
+loss = 0.5
 title = "The Nile perch"
 region = "Sub-Saharan Africa"
 where = "Lake Victoria"
@@ -547,6 +696,10 @@ bottom = ["wildlife", "food"]
 
 [[card]]
 id = "west-africa-fish"
+mechanism = "sea"
+from = 1985
+years = 50
+loss = 0.6
 title = "Other people's fleets"
 region = "Sub-Saharan Africa"
 where = "Senegal, Mauritania, The Gambia"
@@ -560,6 +713,11 @@ bottom = ["marine life", "food", "displaced people"]
 
 [[card]]
 id = "sahel-regreening"
+mechanism = "soil"
+from = 1985
+years = 35
+loss = -0.2
+worn_before = 0.6
 title = "Trees the farmers let grow"
 region = "Sub-Saharan Africa"
 where = "Maradi and Zinder, Niger"
@@ -574,6 +732,10 @@ note = "A case of keeping and rebuilding; include it as a positive card."
 
 [[card]]
 id = "niger-delta-oil"
+mechanism = "clean"
+from = 1958
+years = 70
+loss = 0.5
 title = "Oil in the creeks"
 region = "Sub-Saharan Africa"
 where = "Niger Delta, Nigeria"
@@ -587,6 +749,10 @@ bottom = ["marine life", "health", "livelihoods"]
 
 [[card]]
 id = "madagascar-red-rivers"
+mechanism = "forest"
+from = 1900
+years = 130
+loss = 0.75
 title = "Red rivers"
 region = "Sub-Saharan Africa"
 where = "Madagascar highlands and west coast"
@@ -600,6 +766,10 @@ bottom = ["wildlife", "soil", "food"]
 
 [[card]]
 id = "empty-forest"
+mechanism = "wildlife"
+from = 1975
+years = 70
+loss = 0.6
 title = "Roads into the forest"
 region = "Sub-Saharan Africa"
 where = "Congo Basin"
@@ -614,6 +784,10 @@ bottom = ["wildlife", "carbon"]
 # ---------------------------------------------------------------- South Asia
 [[card]]
 id = "india-vultures"
+mechanism = "wildlife"
+from = 1993
+years = 13
+loss = 0.25
 title = "Vultures and a cattle painkiller"
 region = "South Asia"
 where = "India, Pakistan, Nepal"
@@ -627,6 +801,10 @@ bottom = ["wildlife deaths", "deaths", "health"]
 
 [[card]]
 id = "punjab-water-smoke"
+mechanism = "water"
+from = 1967
+years = 90
+loss = 0.6
 title = "Free power, falling water, autumn smoke"
 region = "South Asia"
 where = "Punjab and Haryana, India"
@@ -640,6 +818,10 @@ bottom = ["water", "health", "deaths"]
 
 [[card]]
 id = "bengal-salt"
+mechanism = "soil"
+from = 1965
+years = 80
+loss = 0.3
 title = "Salt in the delta"
 region = "South Asia"
 where = "South-west Bangladesh"
@@ -653,6 +835,7 @@ bottom = ["food", "health", "displaced people"]
 
 [[card]]
 id = "himalaya-ice"
+mechanism = "climate"
 title = "Himalayan ice"
 region = "South Asia"
 where = "Hindu Kush, Karakoram and Himalaya"
@@ -666,6 +849,10 @@ bottom = ["deaths", "water", "food"]
 
 [[card]]
 id = "indus-delta"
+mechanism = "water"
+from = 1932
+years = 70
+loss = 0.35
 title = "A delta the river no longer reaches"
 region = "South Asia"
 where = "Sindh, Pakistan"
@@ -679,6 +866,7 @@ bottom = ["coast", "marine life", "displaced people"]
 
 [[card]]
 id = "sri-lanka-fertiliser"
+mechanism = "policy"
 title = "Organic overnight"
 region = "South Asia"
 where = "Sri Lanka"
@@ -694,6 +882,10 @@ note = "A well-meant ecological policy applied without transition; the crisis ha
 # ---------------------------------------------------------------- East Asia
 [[card]]
 id = "four-pests"
+mechanism = "wildlife"
+from = 1958
+years = 3
+loss = 0.1
 title = "The sparrow campaign"
 region = "East Asia"
 where = "China, 1958"
@@ -708,6 +900,11 @@ note = "One contributor among several to the famine."
 
 [[card]]
 id = "loess-plateau"
+mechanism = "soil"
+from = 1999
+years = 25
+loss = -0.25
+worn_before = 0.5
 title = "The Loess Plateau, down and up"
 region = "East Asia"
 where = "Shaanxi, China"
@@ -721,6 +918,10 @@ bottom = ["soil", "livelihoods", "water"]
 
 [[card]]
 id = "yangtze"
+mechanism = "sea"
+from = 1960
+years = 60
+loss = 0.7
 title = "The Yangtze's large animals"
 region = "East Asia"
 where = "Yangtze River, China"
@@ -734,6 +935,10 @@ bottom = ["wildlife deaths", "livelihoods"]
 
 [[card]]
 id = "yellow-sea-flats"
+mechanism = "sea"
+from = 1955
+years = 65
+loss = 0.5
 title = "Mudflats and the flyway"
 region = "East Asia"
 where = "Yellow Sea coast, China and Korea"
@@ -747,6 +952,10 @@ bottom = ["wildlife deaths", "coast"]
 
 [[card]]
 id = "north-china-plain"
+mechanism = "water"
+from = 1965
+years = 80
+loss = 0.6
 title = "The North China Plain's water"
 region = "East Asia"
 where = "Hebei, Beijing, Tianjin"
@@ -760,6 +969,10 @@ bottom = ["water"]
 
 [[card]]
 id = "mongolia-cashmere"
+mechanism = "soil"
+from = 1990
+years = 50
+loss = 0.4
 title = "Cashmere and the grass"
 region = "East Asia"
 where = "Mongolia"
@@ -773,6 +986,7 @@ bottom = ["soil", "livelihoods", "health"]
 
 [[card]]
 id = "china-pork-soy"
+mechanism = "elsewhere"
 title = "Pork here, soy there"
 region = "East Asia"
 where = "China's feed demand, felt in Brazil"
@@ -788,6 +1002,10 @@ note = "A card whose cause and effect are a hemisphere apart; it exists to carry
 # ---------------------------------------------------------------- Southeast Asia
 [[card]]
 id = "indonesia-peat"
+mechanism = "forest"
+from = 1980
+years = 60
+loss = 0.55
 title = "Drained peat and the haze"
 region = "Southeast Asia"
 where = "Sumatra and Kalimantan, Indonesia"
@@ -801,6 +1019,10 @@ bottom = ["wildlife deaths", "deaths", "carbon", "forest"]
 
 [[card]]
 id = "mekong-dams"
+mechanism = "sea"
+from = 1993
+years = 50
+loss = 0.5
 title = "The Mekong's pulse"
 region = "Southeast Asia"
 where = "Mekong River: China, Laos, Cambodia, Vietnam"
@@ -814,6 +1036,10 @@ bottom = ["food", "marine life", "coast"]
 
 [[card]]
 id = "asia-mangrove-shrimp"
+mechanism = "sea"
+from = 1975
+years = 35
+loss = 0.3
 title = "Mangroves for shrimp"
 region = "Southeast Asia"
 where = "Thailand, Vietnam, Indonesia, the Philippines"
@@ -827,6 +1053,10 @@ bottom = ["marine life", "livelihoods", "deaths", "coast", "carbon"]
 
 [[card]]
 id = "jakarta-sinking"
+mechanism = "water"
+from = 1975
+years = 70
+loss = 0.15
 title = "A capital sinking"
 region = "Southeast Asia"
 where = "Jakarta, Indonesia"
@@ -840,6 +1070,10 @@ bottom = ["homes", "displaced people"]
 
 [[card]]
 id = "reef-blast-fishing"
+mechanism = "sea"
+from = 1960
+years = 70
+loss = 0.5
 title = "Dynamite and cyanide on the reef"
 region = "Southeast Asia"
 where = "Philippines and eastern Indonesia"
@@ -853,6 +1087,10 @@ bottom = ["marine life", "food"]
 
 [[card]]
 id = "sand-mining"
+mechanism = "sea"
+from = 1995
+years = 50
+loss = 0.25
 title = "Sand"
 region = "Southeast Asia"
 where = "Mekong delta, Cambodia; Indonesian islands"
@@ -867,6 +1105,7 @@ bottom = ["homes", "coast"]
 # ---------------------------------------------------------------- Oceania, the oceans and the poles
 [[card]]
 id = "great-barrier-reef"
+mechanism = "climate"
 title = "Bleaching on the Great Barrier Reef"
 region = "Oceania, oceans and poles"
 where = "Queensland, Australia"
@@ -880,6 +1119,10 @@ bottom = ["marine life", "livelihoods"]
 
 [[card]]
 id = "murray-darling"
+mechanism = "water"
+from = 1950
+years = 60
+loss = 0.5
 title = "The Darling stops flowing"
 region = "Oceania, oceans and poles"
 where = "Murray-Darling basin, Australia"
@@ -893,6 +1136,10 @@ bottom = ["wildlife deaths", "water"]
 
 [[card]]
 id = "australia-introductions"
+mechanism = "wildlife"
+from = 1860
+years = 160
+loss = 0.45
 title = "Rabbits, foxes, toads"
 region = "Oceania, oceans and poles"
 where = "Australia"
@@ -906,6 +1153,7 @@ bottom = ["wildlife deaths", "soil"]
 
 [[card]]
 id = "black-summer"
+mechanism = "climate"
 title = "Black Summer"
 region = "Oceania, oceans and poles"
 where = "South-eastern Australia, 2019 to 2020"
@@ -919,6 +1167,7 @@ bottom = ["wildlife deaths", "deaths", "forest"]
 
 [[card]]
 id = "atoll-freshwater"
+mechanism = "climate"
 title = "Atolls and their fresh water"
 region = "Oceania, oceans and poles"
 where = "Tuvalu, Kiribati, Marshall Islands"
@@ -932,6 +1181,10 @@ bottom = ["water", "food", "displaced people"]
 
 [[card]]
 id = "nauru-phosphate"
+mechanism = "soil"
+from = 1907
+years = 90
+loss = 0.9
 title = "An island mined out"
 region = "Oceania, oceans and poles"
 where = "Nauru"
@@ -945,6 +1198,10 @@ bottom = ["soil", "health", "livelihoods"]
 
 [[card]]
 id = "southern-ocean-whales-krill"
+mechanism = "sea"
+from = 1904
+years = 70
+loss = 0.6
 title = "Whales, krill and iron"
 region = "Oceania, oceans and poles"
 where = "Southern Ocean"
@@ -959,6 +1216,7 @@ note = "The whale iron cycle is a hypothesis with some support."
 
 [[card]]
 id = "arctic-sea-ice"
+mechanism = "climate"
 title = "Arctic sea ice"
 region = "Oceania, oceans and poles"
 where = "Arctic Ocean and the Alaskan coast"
@@ -972,6 +1230,7 @@ bottom = ["wildlife", "displaced people"]
 
 [[card]]
 id = "ozone-layer"
+mechanism = "climate"
 title = "The ozone layer"
 region = "Oceania, oceans and poles"
 where = "Antarctic stratosphere"

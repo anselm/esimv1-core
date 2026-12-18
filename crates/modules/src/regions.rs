@@ -37,12 +37,12 @@ use std::collections::BTreeMap;
 // ------------------------------------------------------------------------------------------ the ground
 
 #[derive(Serialize, Deserialize, Clone, Default)]
-struct Piece { bioregion: usize, state: usize, people_2020: f64, area_ha: f64, farmable_ha: f64 }
+pub(crate) struct Piece { pub(crate) bioregion: usize, pub(crate) state: usize, pub(crate) people_2020: f64, pub(crate) area_ha: f64, pub(crate) farmable_ha: f64 }
 /// The record folder's three tables: states at their start, bioregions, and the pieces that join them.
 #[derive(Serialize, Deserialize, Clone, Default)]
-struct Ground {
-    states: Vec<String>, state_names: Vec<String>, people_1900: Vec<f64>, cropland_1900: Vec<f64>, income_1900: Vec<f64>,
-    bioregions: Vec<i64>, bioregion_names: Vec<String>, pieces: Vec<Piece>,
+pub(crate) struct Ground {
+    pub(crate) states: Vec<String>, state_names: Vec<String>, people_1900: Vec<f64>, cropland_1900: Vec<f64>, income_1900: Vec<f64>,
+    pub(crate) bioregions: Vec<i64>, pub(crate) bioregion_names: Vec<String>, pub(crate) pieces: Vec<Piece>,
 }
 fn split_csv(line: &str) -> Vec<String> {
     let (mut out, mut cur, mut quoted) = (Vec::new(), String::new(), false);
@@ -52,7 +52,7 @@ fn split_csv(line: &str) -> Vec<String> {
     out.push(cur);
     out
 }
-fn read_csv(folder: &str, file: &str) -> Result<Vec<BTreeMap<String, String>>, String> {
+pub(crate) fn read_csv(folder: &str, file: &str) -> Result<Vec<BTreeMap<String, String>>, String> {
     let path = esim_registry::paths::event(folder).join(file);
     let text = std::fs::read_to_string(&path).map_err(|e| format!("{}: {e}", path.display()))?;
     let mut lines = text.lines().filter(|l| !l.trim().is_empty() && !l.starts_with('#'));
@@ -60,7 +60,7 @@ fn read_csv(folder: &str, file: &str) -> Result<Vec<BTreeMap<String, String>>, S
     Ok(lines.map(|l| head.iter().cloned().zip(split_csv(l)).collect()).collect())
 }
 impl Ground {
-    fn load(folder: &str) -> Result<Ground, String> {
+    pub(crate) fn load(folder: &str) -> Result<Ground, String> {
         let num = |r: &BTreeMap<String, String>, k: &str| r.get(k).and_then(|s| s.trim().parse::<f64>().ok()).unwrap_or(0.0);
         let mut g = Ground::default();
         for r in read_csv(folder, "states.csv")? {
@@ -80,7 +80,7 @@ impl Ground {
         for (p, v) in self.pieces.iter().zip(per_piece) { out[p.state] += v; }
         out
     }
-    fn by_bioregion(&self, per_piece: &[f64]) -> Vec<f64> {
+    pub(crate) fn by_bioregion(&self, per_piece: &[f64]) -> Vec<f64> {
         let mut out = vec![0.0; self.bioregions.len()];
         for (p, v) in self.pieces.iter().zip(per_piece) { out[p.bioregion] += v; }
         out
@@ -91,14 +91,14 @@ impl Ground {
         self.pieces.iter().map(|p| if total[p.state] > 0.0 { p.people_2020 / total[p.state] } else { 0.0 }).collect()
     }
 }
-fn folder_of(p: &toml::Value) -> String { param_str(p, "folder", "bioregions").to_string() }
+pub(crate) fn folder_of(p: &toml::Value) -> String { param_str(p, "folder", "bioregions").to_string() }
 fn column(ctx: &Ctx, table: &str, name: &str, n: usize, default: f64) -> Vec<f64> {
     ctx.world_table(table).and_then(|t| t.column(name)).filter(|c| c.len() == n).map(|c| c.to_vec()).unwrap_or_else(|| vec![default; n])
 }
-fn write(ctx: &mut Ctx, table: &str, cols: &[(&str, &[f64])]) {
+pub(crate) fn write(ctx: &mut Ctx, table: &str, cols: &[(&str, &[f64])]) {
     ctx.world_table_write(table, cols.iter().map(|(k, v)| (k.to_string(), v.to_vec())).collect(), vec![]);
 }
-fn round4(v: &[f64]) -> Vec<f64> { v.iter().map(|x| if *x == 0.0 || !x.is_finite() { 0.0 } else { let m = 10f64.powi(3 - x.abs().log10().floor() as i32); (x * m).round() / m }).collect() }
+pub(crate) fn round4(v: &[f64]) -> Vec<f64> { v.iter().map(|x| if *x == 0.0 || !x.is_finite() { 0.0 } else { let m = 10f64.powi(3 - x.abs().log10().floor() as i32); (x * m).round() / m }).collect() }
 const FOLDER_NOTE: &str = "the record folder with states.csv, bioregions.csv and pieces.csv; give every regions module the same one";
 const DT_NOTE: &str = "the step of the whole family; give every limits and regions module the same value";
 
@@ -268,6 +268,7 @@ impl Farms {
             .param("protect_share", param_f64(p, "protect_share", 0.0), "", "see protect_from")
             .subscribe("limits.pollution", "{ index }")
             .read("regions.economy", "table", true, "what each state gives to farming, and the food its people want").read("regions.people", "table", false, "people per state")
+            .read("regions.nature", "table", false, "yield_factor per bioregion: the condition of its soil and water, when a regions.nature module stands before this one")
             .own("regions.harvest", "table")
             .publish("limits.food", "{ per_person, food, land_ha, yield_kg_ha, inputs_per_ha, share_of_output } every step: the world's totals, for the world's pollution")
             .publish("regions.harvested", "{ year, whole_year } every step, after the harvest table is written: the cue for trade")
@@ -299,6 +300,10 @@ impl Module for Farms {
                 if !self.started { self.smoothed = inputs.clone(); } else { for i in 0..n { self.smoothed[i] += (inputs[i] - self.smoothed[i]) * dt / 2.0; } }
                 let (left, land) = (self.ground.by_state(&self.convertible), self.ground.by_state(&self.cropland));
                 let policy = if t >= self.policy_year { self.policy_yield } else { 1.0 };
+                // the condition of each bioregion's soil and water, where regions.nature keeps it: a state's harvest is scaled by its cropland's
+                let nature = column(ctx, "regions.nature", "yield_factor", self.ground.bioregions.len(), 1.0);
+                let mut scaled = vec![0.0; n];
+                for (k, x) in self.ground.pieces.iter().enumerate() { scaled[x.state] += self.cropland[k] * nature[x.bioregion]; }
                 let degrade = interp(self.pollution, &[0.0, 10.0, 20.0, 30.0], &[0.0, 0.1, 0.3, 0.5]);
                 let (mut developed, mut per_ha, mut food, mut life) = (vec![0.0; n], vec![0.0; n], vec![0.0; n], vec![0.0; n]);
                 for i in 0..n {
@@ -314,7 +319,7 @@ impl Module for Farms {
                     }
                     self.fertility[i] += ((self.fertility0[i] - self.fertility[i]) / 20.0 - self.fertility[i] * degrade) * dt;
                     let land_yield = self.fertility[i] * multiplier;
-                    food[i] = land_yield * land[i] * 0.63;
+                    food[i] = land_yield * land[i] * 0.63 * if land[i] > 0.0 { scaled[i] / land[i] } else { 1.0 };
                     life[i] = self.land_life * (1.2 * (-self.erosion_e * land_yield / 600.0).exp()).max(0.04);
                 }
                 self.started = true;
