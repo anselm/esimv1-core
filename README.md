@@ -50,7 +50,7 @@ has the rest, and describes the run folder, whose layout carries a `format` numb
 
 ## Status
 
-Version 0.3.0. A research project. It has been used by one team, on fourteen scenarios.
+Version 0.5.0. A research project. It has been used by one team, on fourteen scenarios.
 New kinds of module are compiled in; a scenario kept elsewhere cannot yet bring its own.
 `docs/system/limits.md` lists what each model is known to get wrong.
 

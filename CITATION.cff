@@ -12,6 +12,9 @@ abstract: >-
 authors:
   - family-names: Hook
     given-names: Anselm
+    orcid: "https://orcid.org/0009-0002-8884-9908"
+version: 0.5.0
+date-released: "2026-12-19"
 license: MIT
 repository-code: "https://github.com/anselm/esimv1-core"
 url: "https://esimv1.exe.xyz/"
