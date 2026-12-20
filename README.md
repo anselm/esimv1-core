@@ -65,5 +65,7 @@ their own terms, which each folder's README names. In particular `data/events/bi
 Earth's bioregion membership (CC BY-NC 4.0, non-commercial use only) and `data/events/limits/` holds a
 run of pyworld3 (CeCILL 2.1).
 
-Anselm Hook directs the project. Most of the code and documentation was written by Claude, Anthropic's
-language model, working at his direction. `CITATION.cff` gives the form to cite.
+Anselm Hook conceived and directs the project. The architecture is his: separate modules on one clock,
+ledgers that must close, and the rule that a module computes its outcome and can be caught wrong by a
+record. So are the choice of scenarios and the judgement of what counts as checked. Most of the code and
+documentation was written by Claude, Anthropic's language model, to his design and under his review. `CITATION.cff` gives the form to cite.
