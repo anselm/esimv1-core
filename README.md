@@ -1,5 +1,7 @@
 # esimv1-core
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25440724.svg)](https://doi.org/10.5281/zenodo.25440724)
+
 The engine of [esimv1](https://github.com/anselm/esimv1): a simulator for whole places.
 Fields, networks, populations, agents and rules run on one clock, with ledgers that must
 close at every seam and runs that replay to the same digest. A scenario is assembled from
