@@ -61,8 +61,9 @@ Free and open source, MIT.
 ## Licence and authorship
 
 The code is MIT (`LICENSE`). A few record files under `data/events/` are other publishers' data and keep
-their own terms, which each folder's README names. In particular `data/events/bioregions/` holds One
-Earth's bioregion membership (CC BY-NC 4.0, non-commercial use only) and `data/events/limits/` holds a
+their own terms, which each folder's README names. In particular `data/events/bioregions/` holds bioregion
+membership from the One Earth Bioregions Framework (One Earth, 2023, oneearth.org), licensed CC BY-NC 4.0, for
+non-commercial use only, and `data/events/limits/` holds a
 run of pyworld3 (CeCILL 2.1).
 
 Anselm Hook conceived and directs the project. The architecture is his: separate modules on one clock,
