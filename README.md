@@ -55,3 +55,13 @@ New kinds of module are compiled in; a scenario kept elsewhere cannot yet bring 
 `docs/system/limits.md` lists what each model is known to get wrong.
 
 Free and open source, MIT.
+
+## Licence and authorship
+
+The code is MIT (`LICENSE`). A few record files under `data/events/` are other publishers' data and keep
+their own terms, which each folder's README names. In particular `data/events/bioregions/` holds One
+Earth's bioregion membership (CC BY-NC 4.0, non-commercial use only) and `data/events/limits/` holds a
+run of pyworld3 (CeCILL 2.1).
+
+Anselm Hook directs the project. Most of the code and documentation was written by Claude, Anthropic's
+language model, working at his direction. `CITATION.cff` gives the form to cite.

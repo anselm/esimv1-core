@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "esimv1-core: the engine of the esimv1 whole-system simulator"
+abstract: >-
+  The engine of esimv1, a whole-system simulator in Rust: a kernel (a clock, an event bus,
+  ledgers that must close, shared world fields, per-module random streams, snapshots), a
+  registry that fetches and verifies data, the module kinds, an auditor and the esim command
+  line. It writes run folders that can be replayed and audited. Some record files under
+  data/events are other publishers' data under their own licences, named in each folder's
+  README.
+authors:
+  - family-names: Hook
+    given-names: Anselm
+license: MIT
+repository-code: "https://github.com/anselm/esimv1-core"
+url: "https://esimv1.exe.xyz/"
+keywords:
+  - simulation
+  - earth system
+  - digital twin
+  - wildfire
+  - climate
+  - bioregions
